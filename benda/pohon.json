@@ -1,0 +1,8 @@
+{
+  "ket": "pohon balok",
+  "bagian": [
+    {"bentuk": "kotak", "pos": [0, 0, 1.0], "ukuran": [0.6, 0.6, 2.0], "warna": "#8a5a36"},
+    {"nama": "daun", "bentuk": "kotak", "pos": [0, 0, 2.6], "ukuran": [2.2, 2.2, 1.4], "warna": "#3fae4e", "bulat": 0.3, "ikut_warna": true},
+    {"nama": "daun", "bentuk": "kotak", "pos": [0, 0, 3.6], "ukuran": [1.4, 1.4, 0.9], "warna": "#57c75f", "bulat": 0.3, "ikut_warna": true}
+  ]
+}

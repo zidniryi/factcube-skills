@@ -1,0 +1,20 @@
+{
+ "ket": "garis lintasan orbit",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    3.0,
+    0.03
+   ],
+   "warna": "#cfd6ff",
+   "cahaya": 0.6
+  }
+ ]
+}

@@ -1,0 +1,884 @@
+{
+ "judul": "Gurita punya 3 jantung",
+ "alas": "laut",
+ "suara": "id-ID-ArdiNeural",
+ "kecepatan": 1.14,
+ "benda": {
+  "gurita": {
+   "model": "gurita",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  "insang1": {
+   "model": "jantung",
+   "pos": [
+    -0.9,
+    -0.35,
+    2.75
+   ],
+   "skala": 0.62,
+   "awal": "sembunyi"
+  },
+  "insang2": {
+   "model": "jantung",
+   "pos": [
+    0.9,
+    -0.35,
+    2.75
+   ],
+   "skala": 0.62,
+   "awal": "sembunyi"
+  },
+  "utama": {
+   "model": "jantung",
+   "pos": [
+    0,
+    -0.5,
+    3.05
+   ],
+   "skala": 0.88,
+   "awal": "sembunyi"
+  },
+  "tetes": {
+   "model": "tetes",
+   "pos": [
+    2.7,
+    -3.0,
+    0.2
+   ],
+   "skala": 1.3,
+   "awal": "sembunyi"
+  },
+  "maskot": {
+   "model": "kubi",
+   "pos": [
+    -2.9,
+    -3.3,
+    0
+   ],
+   "skala": 0.85,
+   "hadap": 12,
+   "awal": "sembunyi"
+  },
+  "rl1": {
+   "model": "rumput_laut",
+   "pos": [
+    -4.2,
+    2.6,
+    0
+   ],
+   "skala": 1.4
+  },
+  "rl2": {
+   "model": "rumput_laut",
+   "pos": [
+    4.3,
+    3.4,
+    0
+   ],
+   "skala": 1.7
+  },
+  "rl3": {
+   "model": "rumput_laut",
+   "pos": [
+    2.6,
+    4.4,
+    0
+   ]
+  },
+  "karang": {
+   "model": "karang",
+   "pos": [
+    -4.0,
+    -1.2,
+    0
+   ],
+   "skala": 1.1
+  },
+  "karang2": {
+   "model": "karang",
+   "pos": [
+    4.2,
+    -0.4,
+    0
+   ],
+   "warna": "#c77dff"
+  },
+  "batu": {
+   "model": "batu",
+   "pos": [
+    -1.8,
+    4.0,
+    0
+   ],
+   "skala": 1.3
+  },
+  "ikan": {
+   "model": "ikan",
+   "pos": [
+    -9,
+    2.0,
+    5.4
+   ]
+  },
+  "ikan2": {
+   "model": "ikan",
+   "pos": [
+    -12,
+    3.5,
+    6.6
+   ],
+   "skala": 0.7,
+   "warna": "#5ec8ff"
+  },
+  "ikan3": {
+   "model": "ikan",
+   "pos": [
+    3.4,
+    -3.0,
+    0.5
+   ],
+   "skala": 1.1,
+   "hadap": 180,
+   "warna": "#ff8a3d",
+   "awal": "sembunyi"
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Tahu nggak? Gurita punya *tiga jantung!*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.3
+    ],
+    "jarak": 27,
+    "azimuth": -8,
+    "elevasi": 14
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "ikan",
+     "ke": [
+      9,
+      2.0,
+      5.4
+     ],
+     "cepat": 7,
+     "miring": 0
+    },
+    {
+     "saat": "Gurita",
+     "apa": "putar",
+     "benda": "gurita",
+     "cepat": 0.8
+    },
+    {
+     "saat": "tiga",
+     "apa": "angka",
+     "tulisan": "3",
+     "y": 0.22
+    },
+    {
+     "saat": "jantung",
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": "jantung",
+     "apa": "muncul",
+     "benda": "utama"
+    },
+    {
+     "saat": "jantung",
+     "tunda": 0.12,
+     "apa": "muncul",
+     "benda": "insang1"
+    },
+    {
+     "saat": "jantung",
+     "tunda": 0.24,
+     "apa": "muncul",
+     "benda": "insang2"
+    }
+   ]
+  },
+  {
+   "teks": "Dua jantung memompa darah ke *insang,*",
+   "fakta": 1,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     3.0
+    ],
+    "jarak": 17,
+    "azimuth": 6,
+    "elevasi": 8
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 0.7
+    },
+    {
+     "saat": "Dua",
+     "apa": "detak",
+     "benda": "insang1"
+    },
+    {
+     "saat": "Dua",
+     "apa": "detak",
+     "benda": "insang2"
+    },
+    {
+     "saat": "insang",
+     "apa": "label",
+     "benda": "insang1",
+     "tulisan": "jantung insang",
+     "geser": [
+      -0.12,
+      -0.11
+     ]
+    },
+    {
+     "saat": "insang",
+     "tunda": 0.1,
+     "apa": "label",
+     "benda": "insang2",
+     "tulisan": "jantung insang",
+     "geser": [
+      0.12,
+      -0.14
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "satu lagi mengalirkannya ke *seluruh tubuh.*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     2.2
+    ],
+    "jarak": 23,
+    "azimuth": -14,
+    "elevasi": 14
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama"
+    },
+    {
+     "saat": "satu",
+     "apa": "label",
+     "benda": "utama",
+     "tulisan": "jantung utama",
+     "geser": [
+      0.02,
+      -0.13
+     ]
+    },
+    {
+     "saat": "seluruh",
+     "apa": "aliran",
+     "dari": "utama",
+     "ke": [
+      [
+       -3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       -1.4,
+       -3.0,
+       0.6
+      ],
+      [
+       1.4,
+       -3.0,
+       0.6
+      ]
+     ],
+     "warna": "#ff5a6e"
+    }
+   ]
+  },
+  {
+   "teks": "Darahnya pun bukan merah, tapi *biru!*",
+   "fakta": 2,
+   "kamera": {
+    "lihat": [
+     1.0,
+     -1.0,
+     1.9
+    ],
+    "jarak": 24,
+    "azimuth": 10,
+    "elevasi": 12
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.14
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama"
+    },
+    {
+     "saat": "merah",
+     "apa": "jatuh",
+     "benda": "tetes"
+    },
+    {
+     "saat": "merah",
+     "apa": "warna",
+     "benda": "tetes",
+     "jadi": "#e8243c",
+     "lama": 0.8
+    },
+    {
+     "saat": "biru",
+     "apa": "warna",
+     "benda": "utama",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "biru",
+     "apa": "warna",
+     "benda": "insang1",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "biru",
+     "apa": "warna",
+     "benda": "insang2",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "biru",
+     "apa": "angka",
+     "tulisan": "BIRU",
+     "warna": "#5cc8ff",
+     "y": 0.22
+    },
+    {
+     "saat": "biru",
+     "apa": "aliran",
+     "dari": "utama",
+     "ke": [
+      [
+       -3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       -1.4,
+       -3.0,
+       0.6
+      ],
+      [
+       1.4,
+       -3.0,
+       0.6
+      ]
+     ],
+     "warna": "#4da3ff"
+    }
+   ]
+  },
+  {
+   "teks": "Saat berenang, jantung utamanya malah *berhenti* sebentar.",
+   "fakta": 3,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     4.2
+    ],
+    "jarak": 27,
+    "azimuth": 16,
+    "elevasi": 7
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "tetes",
+     "bunyi": null
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      2.6
+     ],
+     "cepat": 1.1
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "utama",
+     "ke": [
+      0,
+      -0.5,
+      5.65
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "insang1",
+     "ke": [
+      -0.8,
+      -0.35,
+      5.35
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "insang2",
+     "ke": [
+      0.8,
+      -0.35,
+      5.35
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.5
+    },
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.16
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "insang1"
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "insang2"
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama",
+     "lama": 1.6
+    },
+    {
+     "saat": "berhenti",
+     "apa": "warna",
+     "benda": "utama",
+     "jadi": "#6b7280",
+     "bunyi": "henti"
+    },
+    {
+     "saat": "berhenti",
+     "apa": "label",
+     "benda": "utama",
+     "tulisan": "berhenti dulu",
+     "geser": [
+      0.1,
+      -0.12
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "Makanya gurita lebih suka *merayap.*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.2
+    ],
+    "jarak": 26,
+    "azimuth": -28,
+    "elevasi": 17
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 1,
+     "bunyi": null
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      0
+     ],
+     "cepat": 0.8
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "utama"
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "insang1"
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "insang2"
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.7
+    },
+    {
+     "saat": "merayap",
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      2.0,
+      -0.6,
+      0
+     ],
+     "cepat": 1.4,
+     "miring": 6
+    }
+   ]
+  },
+  {
+   "teks": "Dan sekitar *dua pertiga* sel sarafnya ada di lengan.",
+   "fakta": 4,
+   "kamera": {
+    "lihat": [
+     0.3,
+     -0.5,
+     1.0
+    ],
+    "jarak": 29,
+    "azimuth": 0,
+    "elevasi": 30
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      0
+     ],
+     "cepat": 0.6,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 0.8
+    },
+    {
+     "saat": "dua",
+     "apa": "angka",
+     "tulisan": "2/3",
+     "y": 0.2
+    },
+    {
+     "saat": "lengan",
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#ffe14d"
+    },
+    {
+     "saat": "lengan",
+     "apa": "aliran",
+     "dari": "gurita/kepala",
+     "ke": [
+      [
+       -3.3,
+       -1.4,
+       0.7
+      ],
+      [
+       3.3,
+       -1.4,
+       0.7
+      ],
+      [
+       -1.4,
+       -3.2,
+       0.6
+      ],
+      [
+       1.4,
+       -3.2,
+       0.6
+      ],
+      [
+       -3.2,
+       1.4,
+       0.7
+      ],
+      [
+       3.2,
+       1.4,
+       0.7
+      ]
+     ],
+     "warna": "#fff27a",
+     "bunyi": "kilau"
+    }
+   ]
+  },
+  {
+   "teks": "Jadi tiap lengan bisa bergerak *setengah mandiri.*",
+   "kamera": {
+    "lihat": [
+     0,
+     -1.4,
+     0.9
+    ],
+    "jarak": 25,
+    "azimuth": 18,
+    "elevasi": 24
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#ffb347"
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 2.2
+    },
+    {
+     "saat": "setengah",
+     "apa": "label",
+     "benda": "gurita/lengan",
+     "tulisan": "punya \"pikiran\" sendiri",
+     "geser": [
+      -0.05,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "Tiap *pengisapnya* juga bisa mencicipi apa pun yang disentuh.",
+   "fakta": 5,
+   "kamera": {
+    "lihat": [
+     1.6,
+     -2.0,
+     0.8
+    ],
+    "jarak": 22,
+    "azimuth": 26,
+    "elevasi": 30
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.6
+    },
+    {
+     "saat": "pengisapnya",
+     "apa": "muncul",
+     "benda": "ikan3"
+    },
+    {
+     "saat": "mencicipi",
+     "apa": "label",
+     "benda": "ikan3",
+     "tulisan": "hmm... ikan!",
+     "geser": [
+      0.02,
+      -0.12
+     ]
+    },
+    {
+     "saat": "mencicipi",
+     "apa": "aliran",
+     "dari": "ikan3",
+     "ke": "gurita/kepala",
+     "warna": "#7dff9a"
+    }
+   ]
+  },
+  {
+   "teks": "Dan kulitnya bisa *ganti warna* dalam sekejap!",
+   "fakta": 6,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.8
+    ],
+    "jarak": 23,
+    "azimuth": -12,
+    "elevasi": 15
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "ikan3"
+    },
+    {
+     "saat": "ganti",
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#35c9a5",
+     "bunyi": "kilau"
+    },
+    {
+     "saat": "ganti",
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#35c9a5"
+    },
+    {
+     "saat": "warna",
+     "tunda": 0.35,
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#d9a441",
+     "bunyi": "pop"
+    },
+    {
+     "saat": "warna",
+     "tunda": 0.35,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#d9a441"
+    },
+    {
+     "saat": "sekejap",
+     "tunda": 0.25,
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#8b5cf6",
+     "bunyi": "pop"
+    },
+    {
+     "saat": "sekejap",
+     "tunda": 0.25,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#8b5cf6"
+    }
+   ]
+  },
+  {
+   "teks": "Follow buat *fakta unik* lainnya!",
+   "kamera": {
+    "lihat": [
+     -1.2,
+     -1.8,
+     1.9
+    ],
+    "jarak": 23,
+    "azimuth": -4,
+    "elevasi": 11
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "maskot",
+     "benda": "maskot",
+     "gaya": "lambai"
+    }
+   ]
+  }
+ ]
+}

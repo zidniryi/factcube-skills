@@ -1,0 +1,137 @@
+{
+ "ket": "magnetar",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "inti",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.5,
+    1.5,
+    1.5
+   ],
+   "warna": "#a78bfa",
+   "cahaya": 0.7
+  },
+  {
+   "nama": "inti",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.1,
+    1.1,
+    1.1
+   ],
+   "warna": "#f5f0ff",
+   "cahaya": 1.0
+  },
+  {
+   "nama": "medan",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.35,
+    0.05
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  },
+  {
+   "nama": "medan",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    60
+   ],
+   "ukuran": [
+    1.35,
+    0.05
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  },
+  {
+   "nama": "medan",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    120
+   ],
+   "ukuran": [
+    1.35,
+    0.05
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  },
+  {
+   "nama": "sinar",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    2.2
+   ],
+   "ukuran": [
+    0.5,
+    0.5,
+    2.4
+   ],
+   "atas": 0.05,
+   "warna": "#c4b5fd",
+   "cahaya": 0.7
+  },
+  {
+   "nama": "sinar",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    -2.2
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "ukuran": [
+    0.5,
+    0.5,
+    2.4
+   ],
+   "atas": 0.05,
+   "warna": "#c4b5fd",
+   "cahaya": 0.7
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "ket": "blok_nz",
+ "tinggi": 0.95,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.4
+   ],
+   "ukuran": [
+    3.2,
+    3.2,
+    0.8
+   ],
+   "warna": "#2f4ea0",
+   "bulat": 0.12
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.87
+   ],
+   "ukuran": [
+    3.2,
+    3.2,
+    0.16
+   ],
+   "warna": "#7b9cf0",
+   "bulat": 0.1
+  }
+ ]
+}

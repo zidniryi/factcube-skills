@@ -1,0 +1,63 @@
+{
+ "ket": "gundukan sarang semut",
+ "bagian": [
+  {
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    0.45
+   ],
+   "ukuran": [
+    2.6,
+    2.6,
+    0.9
+   ],
+   "warna": "#8a5a36",
+   "atas": 0.45
+  },
+  {
+   "bentuk": "bola",
+   "pos": [
+    0,
+    -0.95,
+    0.3
+   ],
+   "ukuran": [
+    0.95,
+    0.5,
+    0.55
+   ],
+   "warna": "#1b110a"
+  },
+  {
+   "bentuk": "bola",
+   "pos": [
+    -0.9,
+    -0.2,
+    0.2
+   ],
+   "ukuran": [
+    0.3,
+    0.3,
+    0.22
+   ],
+   "warna": "#a8754a"
+  },
+  {
+   "bentuk": "bola",
+   "pos": [
+    0.8,
+    0.3,
+    0.2
+   ],
+   "ukuran": [
+    0.26,
+    0.26,
+    0.2
+   ],
+   "warna": "#a8754a"
+  }
+ ],
+ "tinggi": 1.0
+}

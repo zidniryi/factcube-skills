@@ -1,0 +1,149 @@
+{
+ "ket": "kebun jamur semut",
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.15
+   ],
+   "ukuran": [
+    2.2,
+    0.5,
+    0.3
+   ],
+   "warna": "#6b4a2e",
+   "bulat": 0.12
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    -0.8,
+    0,
+    0.5
+   ],
+   "ukuran": [
+    0.5,
+    0.425,
+    0.45
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    -0.2,
+    0.05,
+    0.6
+   ],
+   "ukuran": [
+    0.62,
+    0.527,
+    0.558
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    0.45,
+    0,
+    0.52
+   ],
+   "ukuran": [
+    0.5,
+    0.425,
+    0.45
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    0.95,
+    -0.02,
+    0.45
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.36000000000000004
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    -0.5,
+    0.1,
+    0.9
+   ],
+   "ukuran": [
+    0.36,
+    0.306,
+    0.324
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    0.1,
+    0.0,
+    1.0
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.36000000000000004
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    0.7,
+    0.1,
+    0.85
+   ],
+   "ukuran": [
+    0.34,
+    0.28900000000000003,
+    0.30600000000000005
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  },
+  {
+   "nama": "jamur",
+   "bentuk": "bola",
+   "pos": [
+    -1.0,
+    0.0,
+    0.85
+   ],
+   "ukuran": [
+    0.3,
+    0.255,
+    0.27
+   ],
+   "warna": "#f6efd8",
+   "ikut_warna": true
+  }
+ ],
+ "tinggi": 1.2
+}

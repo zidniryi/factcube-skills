@@ -1,0 +1,70 @@
+{
+ "ket": "awan gas hidrogen",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -1.1,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.3,
+    0.9,
+    1.0
+   ],
+   "warna": "#7fe3ff",
+   "cahaya": 0.25
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0.35
+   ],
+   "ukuran": [
+    1.7,
+    1.0,
+    1.4
+   ],
+   "warna": "#8eeaff",
+   "cahaya": 0.25
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    1.15,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.4,
+    0.9,
+    1.05
+   ],
+   "warna": "#7fe3ff",
+   "cahaya": 0.25
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0.1,
+    -0.2
+   ],
+   "ukuran": [
+    2.9,
+    1.0,
+    0.9
+   ],
+   "warna": "#6fd6f5",
+   "cahaya": 0.2
+  }
+ ]
+}

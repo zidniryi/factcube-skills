@@ -1,0 +1,21 @@
+{
+ "ket": "lorong tegak",
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.25
+   ],
+   "ukuran": [
+    0.55,
+    0.3,
+    2.5
+   ],
+   "warna": "#24160d",
+   "bulat": 0.2
+  }
+ ],
+ "tinggi": 2.5
+}

@@ -1,0 +1,237 @@
+{
+ "ket": "rubah cokelat",
+ "tinggi": 1.8,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.8
+   ],
+   "ukuran": [
+    1.7,
+    0.75,
+    0.75
+   ],
+   "warna": "#c0702c",
+   "bulat": 0.2,
+   "nama": "badan"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.05,
+    0,
+    1.15
+   ],
+   "ukuran": [
+    0.8,
+    0.7,
+    0.65
+   ],
+   "warna": "#c0702c",
+   "bulat": 0.2,
+   "nama": "kepala"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.55,
+    0,
+    1.05
+   ],
+   "ukuran": [
+    0.45,
+    0.4,
+    0.3
+   ],
+   "warna": "#fff3e0",
+   "bulat": 0.1,
+   "nama": "moncong"
+  },
+  {
+   "nama": "hidung",
+   "bentuk": "bola",
+   "pos": [
+    1.78,
+    0,
+    1.12
+   ],
+   "ukuran": [
+    0.14,
+    0.14,
+    0.12
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.95,
+    -0.2,
+    1.62
+   ],
+   "ukuran": [
+    0.25,
+    0.14,
+    0.42
+   ],
+   "warna": "#c0702c",
+   "bulat": 0.05,
+   "nama": "telinga"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.95,
+    0.2,
+    1.62
+   ],
+   "ukuran": [
+    0.25,
+    0.14,
+    0.42
+   ],
+   "warna": "#c0702c",
+   "bulat": 0.05,
+   "nama": "telinga"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    1.28,
+    -0.36,
+    1.25
+   ],
+   "ukuran": [
+    0.12,
+    0.06,
+    0.16
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    1.28,
+    0.36,
+    1.25
+   ],
+   "ukuran": [
+    0.12,
+    0.06,
+    0.16
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.25,
+    0,
+    1.0
+   ],
+   "ukuran": [
+    1.0,
+    0.42,
+    0.42
+   ],
+   "warna": "#c0702c",
+   "bulat": 0.18,
+   "rot": [
+    0,
+    -25,
+    0
+   ],
+   "nama": "ekor"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.75,
+    0,
+    1.2
+   ],
+   "ukuran": [
+    0.4,
+    0.43,
+    0.43
+   ],
+   "warna": "#fff3e0",
+   "bulat": 0.14,
+   "rot": [
+    0,
+    -25,
+    0
+   ],
+   "nama": "ujung_ekor"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.55,
+    -0.22,
+    0.28
+   ],
+   "ukuran": [
+    0.2,
+    0.2,
+    0.56
+   ],
+   "warna": "#5a3a22",
+   "bulat": 0.06,
+   "nama": "kaki"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.55,
+    0.22,
+    0.28
+   ],
+   "ukuran": [
+    0.2,
+    0.2,
+    0.56
+   ],
+   "warna": "#5a3a22",
+   "bulat": 0.06,
+   "nama": "kaki"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.65,
+    -0.22,
+    0.28
+   ],
+   "ukuran": [
+    0.2,
+    0.2,
+    0.56
+   ],
+   "warna": "#5a3a22",
+   "bulat": 0.06,
+   "nama": "kaki"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.65,
+    0.22,
+    0.28
+   ],
+   "ukuran": [
+    0.2,
+    0.2,
+    0.56
+   ],
+   "warna": "#5a3a22",
+   "bulat": 0.06,
+   "nama": "kaki"
+  }
+ ]
+}

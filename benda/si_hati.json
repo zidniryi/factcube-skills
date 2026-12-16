@@ -1,0 +1,384 @@
+{
+ "ket": "Si Hati, maskot berbentuk hati",
+ "tinggi": 3.0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.52,
+    0,
+    2.25
+   ],
+   "ukuran": [
+    1.45,
+    1.35,
+    1.45
+   ],
+   "warna": "#ff4f7b"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.52,
+    0,
+    2.25
+   ],
+   "ukuran": [
+    1.45,
+    1.35,
+    1.45
+   ],
+   "warna": "#ff4f7b"
+  },
+  {
+   "nama": "bawah",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    1.42
+   ],
+   "ukuran": [
+    2.4,
+    1.32,
+    1.5
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "atas": 0.06,
+   "warna": "#ff4f7b"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.78,
+    -0.55,
+    2.66
+   ],
+   "ukuran": [
+    0.3,
+    0.12,
+    0.2
+   ],
+   "warna": "#ffc2d1"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    -0.36,
+    -0.72,
+    2.12
+   ],
+   "ukuran": [
+    0.38,
+    0.2,
+    0.46
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    -0.36,
+    -0.83,
+    2.1
+   ],
+   "ukuran": [
+    0.2,
+    0.08,
+    0.26
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    -0.32,
+    -0.88,
+    2.18
+   ],
+   "ukuran": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "warna": "#ffffff",
+   "cahaya": 1
+  },
+  {
+   "nama": "pipi",
+   "bentuk": "bola",
+   "pos": [
+    -0.7,
+    -0.68,
+    1.82
+   ],
+   "ukuran": [
+    0.24,
+    0.1,
+    0.14
+   ],
+   "warna": "#ffa3ba"
+  },
+  {
+   "bentuk": "rantai",
+   "titik": [
+    [
+     -0.3,
+     0,
+     1.0
+    ],
+    [
+     -0.36,
+     -0.05,
+     0.55
+    ],
+    [
+     -0.38,
+     -0.1,
+     0.18
+    ]
+   ],
+   "tebal": [
+    0.11,
+    0.11
+   ],
+   "goyang": 0,
+   "warna": "#c92f5a"
+  },
+  {
+   "nama": "kaki",
+   "bentuk": "bola",
+   "pos": [
+    -0.4,
+    -0.2,
+    0.12
+   ],
+   "ukuran": [
+    0.46,
+    0.62,
+    0.24
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "rantai",
+   "titik": [
+    [
+     -1.05,
+     -0.1,
+     1.9
+    ],
+    [
+     -1.45,
+     -0.3,
+     1.65
+    ],
+    [
+     -1.6,
+     -0.4,
+     2.1
+    ]
+   ],
+   "tebal": [
+    0.09,
+    0.09
+   ],
+   "goyang": 0,
+   "warna": "#c92f5a"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -1.62,
+    -0.42,
+    2.18
+   ],
+   "ukuran": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "warna": "#ff7b9c"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    0.36,
+    -0.72,
+    2.12
+   ],
+   "ukuran": [
+    0.38,
+    0.2,
+    0.46
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    0.36,
+    -0.83,
+    2.1
+   ],
+   "ukuran": [
+    0.2,
+    0.08,
+    0.26
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    0.32,
+    -0.88,
+    2.18
+   ],
+   "ukuran": [
+    0.07,
+    0.07,
+    0.07
+   ],
+   "warna": "#ffffff",
+   "cahaya": 1
+  },
+  {
+   "nama": "pipi",
+   "bentuk": "bola",
+   "pos": [
+    0.7,
+    -0.68,
+    1.82
+   ],
+   "ukuran": [
+    0.24,
+    0.1,
+    0.14
+   ],
+   "warna": "#ffa3ba"
+  },
+  {
+   "bentuk": "rantai",
+   "titik": [
+    [
+     0.3,
+     0,
+     1.0
+    ],
+    [
+     0.36,
+     -0.05,
+     0.55
+    ],
+    [
+     0.38,
+     -0.1,
+     0.18
+    ]
+   ],
+   "tebal": [
+    0.11,
+    0.11
+   ],
+   "goyang": 0,
+   "warna": "#c92f5a"
+  },
+  {
+   "nama": "kaki",
+   "bentuk": "bola",
+   "pos": [
+    0.4,
+    -0.2,
+    0.12
+   ],
+   "ukuran": [
+    0.46,
+    0.62,
+    0.24
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "rantai",
+   "titik": [
+    [
+     1.05,
+     -0.1,
+     1.9
+    ],
+    [
+     1.45,
+     -0.3,
+     1.65
+    ],
+    [
+     1.6,
+     -0.4,
+     2.1
+    ]
+   ],
+   "tebal": [
+    0.09,
+    0.09
+   ],
+   "goyang": 0,
+   "warna": "#c92f5a"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    1.62,
+    -0.42,
+    2.18
+   ],
+   "ukuran": [
+    0.25,
+    0.25,
+    0.25
+   ],
+   "warna": "#ff7b9c"
+  },
+  {
+   "bentuk": "rantai",
+   "titik": [
+    [
+     -0.22,
+     -0.74,
+     1.76
+    ],
+    [
+     0,
+     -0.8,
+     1.62
+    ],
+    [
+     0.22,
+     -0.74,
+     1.76
+    ]
+   ],
+   "tebal": [
+    0.05,
+    0.05
+   ],
+   "goyang": 0,
+   "warna": "#7a1030"
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "ket": "Mars merah",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#d9593a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.435,
+    -0.753,
+    0.233
+   ],
+   "ukuran": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "warna": "#a93d28"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.423,
+    -0.732,
+    -0.308
+   ],
+   "ukuran": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "warna": "#a93d28"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.178,
+    -0.666,
+    0.579
+   ],
+   "ukuran": [
+    0.35,
+    0.35,
+    0.35
+   ],
+   "warna": "#a93d28"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.111,
+    -0.627,
+    -0.636
+   ],
+   "ukuran": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "warna": "#a93d28"
+  },
+  {
+   "nama": "kutub",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0.88
+   ],
+   "ukuran": [
+    0.55,
+    0.55,
+    0.26
+   ],
+   "warna": "#ffffff"
+  }
+ ]
+}

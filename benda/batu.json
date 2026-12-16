@@ -1,0 +1,7 @@
+{
+  "ket": "batu",
+  "bagian": [
+    {"bentuk": "kotak", "pos": [0, 0, 0.45], "ukuran": [1.5, 1.2, 0.9], "warna": "#7d8597", "bulat": 0.35, "ikut_warna": true},
+    {"bentuk": "kotak", "pos": [0.7, -0.2, 0.25], "ukuran": [0.7, 0.7, 0.5], "warna": "#646c80", "bulat": 0.22}
+  ]
+}

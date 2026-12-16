@@ -1,0 +1,176 @@
+{
+ "ket": "alien kubus hijau",
+ "tinggi": 3.7,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "ukuran": [
+    0.5,
+    0.45,
+    1.1
+   ],
+   "warna": "#3fbf63",
+   "bulat": 0.1,
+   "nama": "kaki"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.25
+   ],
+   "ukuran": [
+    1.0,
+    0.7,
+    0.9
+   ],
+   "warna": "#3fbf63",
+   "bulat": 0.12,
+   "nama": "badan"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    2.3
+   ],
+   "ukuran": [
+    1.5,
+    1.25,
+    1.25
+   ],
+   "warna": "#7dff6a",
+   "bulat": 0.2,
+   "nama": "kepala"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    -0.38,
+    -0.62,
+    2.4
+   ],
+   "ukuran": [
+    0.38,
+    0.12,
+    0.55
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    -0.33,
+    -0.7,
+    2.52
+   ],
+   "ukuran": [
+    0.1,
+    0.06,
+    0.12
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.75,
+    0,
+    1.3
+   ],
+   "ukuran": [
+    0.25,
+    0.25,
+    0.8
+   ],
+   "warna": "#7dff6a",
+   "bulat": 0.08,
+   "nama": "lengan"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    0.38,
+    -0.62,
+    2.4
+   ],
+   "ukuran": [
+    0.38,
+    0.12,
+    0.55
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "nama": "mata",
+   "bentuk": "bola",
+   "pos": [
+    0.33,
+    -0.7,
+    2.52
+   ],
+   "ukuran": [
+    0.1,
+    0.06,
+    0.12
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.75,
+    0,
+    1.3
+   ],
+   "ukuran": [
+    0.25,
+    0.25,
+    0.8
+   ],
+   "warna": "#7dff6a",
+   "bulat": 0.08,
+   "nama": "lengan"
+  },
+  {
+   "nama": "antena",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    3.1
+   ],
+   "ukuran": [
+    0.1,
+    0.1,
+    0.6
+   ],
+   "warna": "#3fbf63"
+  },
+  {
+   "nama": "antena",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    3.5
+   ],
+   "ukuran": [
+    0.28,
+    0.28,
+    0.28
+   ],
+   "warna": "#ff6b9d"
+  }
+ ]
+}

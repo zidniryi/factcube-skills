@@ -1,0 +1,135 @@
+{
+ "ket": "Jupiter bergaris dengan bintik merah",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#dca66c"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.72
+   ],
+   "ukuran": [
+    0.6624740629158989,
+    0.07
+   ],
+   "warna": "#a86a3c"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.45
+   ],
+   "ukuran": [
+    0.8525285549745876,
+    0.09
+   ],
+   "warna": "#f3dab0"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.2
+   ],
+   "ukuran": [
+    0.9392958971132712,
+    0.09
+   ],
+   "warna": "#b8733f"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.08
+   ],
+   "ukuran": [
+    0.960794863550169,
+    0.08
+   ],
+   "warna": "#f3dab0"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.62
+   ],
+   "ukuran": [
+    0.7441018098373212,
+    0.09
+   ],
+   "warna": "#a86a3c"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.82
+   ],
+   "ukuran": [
+    0.5453635208501675,
+    0.06
+   ],
+   "warna": "#f3dab0"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.3,
+    -0.9,
+    -0.36
+   ],
+   "ukuran": [
+    0.56,
+    0.3,
+    0.34
+   ],
+   "warna": "#d8432f"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.3,
+    -1.02,
+    -0.36
+   ],
+   "ukuran": [
+    0.3,
+    0.14,
+    0.18
+   ],
+   "warna": "#f2765a"
+  }
+ ]
+}

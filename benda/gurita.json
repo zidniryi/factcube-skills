@@ -1,0 +1,14 @@
+{
+  "ket": "gurita: nama bagian 'kepala', 'lengan', 'mata'",
+  "tinggi": 4.4,
+  "bagian": [
+    {"nama": "kepala", "bentuk": "bola", "pos": [0, 0.15, 2.7], "ukuran": [3.1, 2.8, 3.3], "warna": "#ff6f7d", "ikut_warna": true},
+    {"nama": "lengan", "bentuk": "rantai", "ulang": 8, "mulai": 22.5, "titik": [[0.5, 0, 1.6], [1.6, 0, 0.55], [2.9, 0, 0.3], [3.7, 0.35, 0.55], [3.55, 0.75, 1.15]], "tebal": [0.56, 0.08], "goyang": 0.4, "warna": "#ff6f7d", "ikut_warna": true},
+    {"nama": "mata", "bentuk": "bola", "pos": [-0.62, -1.18, 2.35], "ukuran": [0.82, 0.55, 0.94], "warna": "#ffffff"},
+    {"nama": "mata", "bentuk": "bola", "pos": [0.62, -1.18, 2.35], "ukuran": [0.82, 0.55, 0.94], "warna": "#ffffff"},
+    {"nama": "mata", "bentuk": "bola", "pos": [-0.56, -1.46, 2.32], "ukuran": [0.4, 0.2, 0.52], "warna": "#17121f"},
+    {"nama": "mata", "bentuk": "bola", "pos": [0.56, -1.46, 2.32], "ukuran": [0.4, 0.2, 0.52], "warna": "#17121f"},
+    {"nama": "mata", "bentuk": "bola", "pos": [-0.48, -1.56, 2.46], "ukuran": [0.13, 0.06, 0.13], "warna": "#ffffff", "cahaya": 1},
+    {"nama": "mata", "bentuk": "bola", "pos": [0.64, -1.56, 2.46], "ukuran": [0.13, 0.06, 0.13], "warna": "#ffffff", "cahaya": 1}
+  ]
+}

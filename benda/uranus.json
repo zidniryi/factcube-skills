@@ -1,0 +1,136 @@
+{
+ "ket": "Uranus dengan poros dan cincin tipis",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#74dcdc"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.5
+   ],
+   "ukuran": [
+    0.8390254037844386,
+    0.06
+   ],
+   "warna": "#a9f0ec"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.0
+   ],
+   "ukuran": [
+    0.973,
+    0.06
+   ],
+   "warna": "#4fbfc6"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.5
+   ],
+   "ukuran": [
+    0.8390254037844386,
+    0.06
+   ],
+   "warna": "#a9f0ec"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.55,
+    0.05
+   ],
+   "warna": "#e8ffff"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.75,
+    0.035
+   ],
+   "warna": "#bfeef0"
+  },
+  {
+   "nama": "poros",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    3.3
+   ],
+   "warna": "#ffd23f"
+  },
+  {
+   "nama": "kutub",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    1.68
+   ],
+   "ukuran": [
+    0.34,
+    0.34,
+    0.34
+   ],
+   "warna": "#ff5a5a"
+  },
+  {
+   "nama": "kutub",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    -1.68
+   ],
+   "ukuran": [
+    0.24,
+    0.24,
+    0.24
+   ],
+   "warna": "#ffd23f"
+  }
+ ]
+}

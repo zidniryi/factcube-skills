@@ -1,0 +1,122 @@
+{
+ "ket": "Venus berawan tebal",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#eaac45"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "ukuran": [
+    0.8036646544245033,
+    0.07
+   ],
+   "warna": "#f8d98a"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.12
+   ],
+   "ukuran": [
+    0.9522738916792686,
+    0.09
+   ],
+   "warna": "#d9892c"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.38
+   ],
+   "ukuran": [
+    0.8799864863877742,
+    0.1
+   ],
+   "warna": "#f6cf72"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.75
+   ],
+   "ukuran": [
+    0.6299378277661477,
+    0.07
+   ],
+   "warna": "#d9892c"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.501,
+    -0.597,
+    0.45
+   ],
+   "ukuran": [
+    0.55,
+    0.55,
+    0.55
+   ],
+   "warna": "#f8d98a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.508,
+    -0.726,
+    -0.156
+   ],
+   "ukuran": [
+    0.45,
+    0.45,
+    0.45
+   ],
+   "warna": "#f8d98a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.435,
+    0.753,
+    0.233
+   ],
+   "ukuran": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "warna": "#f8d98a"
+  }
+ ]
+}

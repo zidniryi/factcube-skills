@@ -1,0 +1,463 @@
+{
+ "ket": "Kubi berkaus memalukan (hati raksasa)",
+ "engsel": [
+  {
+   "nama": "kepala",
+   "pos": [
+    0,
+    0,
+    2.05
+   ]
+  },
+  {
+   "nama": "tangan_kiri",
+   "pos": [
+    -0.8,
+    0,
+    1.85
+   ]
+  },
+  {
+   "nama": "tangan_kanan",
+   "pos": [
+    0.8,
+    0,
+    1.85
+   ]
+  }
+ ],
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.32,
+    0,
+    0.4
+   ],
+   "ukuran": [
+    0.52,
+    0.56,
+    0.8
+   ],
+   "warna": "#2b3a67"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.32,
+    0,
+    0.4
+   ],
+   "ukuran": [
+    0.52,
+    0.56,
+    0.8
+   ],
+   "warna": "#2b3a67"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.32,
+    -0.08,
+    0.08
+   ],
+   "ukuran": [
+    0.56,
+    0.74,
+    0.2
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.32,
+    -0.08,
+    0.08
+   ],
+   "ukuran": [
+    0.56,
+    0.74,
+    0.2
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.4
+   ],
+   "ukuran": [
+    1.3,
+    0.72,
+    1.24
+   ],
+   "warna": "#ffd23f",
+   "bulat": 0.16
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    -0.37,
+    1.18
+   ],
+   "ukuran": [
+    0.7,
+    0.06,
+    0.36
+   ],
+   "warna": "#ffd23f"
+  },
+  {
+   "bentuk": "kotak",
+   "di": "tangan_kiri",
+   "pos": [
+    -0.92,
+    0,
+    1.45
+   ],
+   "ukuran": [
+    0.38,
+    0.46,
+    0.95
+   ],
+   "warna": "#ffd23f",
+   "bulat": 0.14
+  },
+  {
+   "bentuk": "bola",
+   "di": "tangan_kiri",
+   "pos": [
+    -0.94,
+    0,
+    0.88
+   ],
+   "ukuran": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "warna": "#e8a878"
+  },
+  {
+   "bentuk": "kotak",
+   "di": "tangan_kanan",
+   "pos": [
+    0.92,
+    0,
+    1.45
+   ],
+   "ukuran": [
+    0.38,
+    0.46,
+    0.95
+   ],
+   "warna": "#ffd23f",
+   "bulat": 0.14
+  },
+  {
+   "bentuk": "bola",
+   "di": "tangan_kanan",
+   "pos": [
+    0.94,
+    0,
+    0.88
+   ],
+   "ukuran": [
+    0.42,
+    0.42,
+    0.42
+   ],
+   "warna": "#e8a878"
+  },
+  {
+   "bentuk": "kotak",
+   "di": "kepala",
+   "pos": [
+    0,
+    0,
+    2.75
+   ],
+   "ukuran": [
+    1.5,
+    1.2,
+    1.35
+   ],
+   "warna": "#e8a878",
+   "bulat": 0.36
+  },
+  {
+   "bentuk": "kotak",
+   "di": "kepala",
+   "pos": [
+    0,
+    0.08,
+    3.38
+   ],
+   "ukuran": [
+    1.64,
+    1.34,
+    0.42
+   ],
+   "warna": "#33202a",
+   "bulat": 0.18
+  },
+  {
+   "bentuk": "kotak",
+   "di": "kepala",
+   "pos": [
+    0.34,
+    -0.5,
+    3.3
+   ],
+   "ukuran": [
+    0.8,
+    0.34,
+    0.3
+   ],
+   "rot": [
+    0,
+    14,
+    0
+   ],
+   "warna": "#33202a"
+  },
+  {
+   "bentuk": "kotak",
+   "di": "kepala",
+   "pos": [
+    0,
+    0.56,
+    2.95
+   ],
+   "ukuran": [
+    1.6,
+    0.3,
+    0.9
+   ],
+   "warna": "#33202a"
+  },
+  {
+   "bentuk": "bola",
+   "di": "kepala",
+   "pos": [
+    -0.34,
+    -0.6,
+    2.82
+   ],
+   "ukuran": [
+    0.19,
+    0.08,
+    0.26
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "bentuk": "bola",
+   "di": "kepala",
+   "pos": [
+    0.34,
+    -0.6,
+    2.82
+   ],
+   "ukuran": [
+    0.19,
+    0.08,
+    0.26
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "bentuk": "bola",
+   "di": "kepala",
+   "pos": [
+    -0.31,
+    -0.65,
+    2.88
+   ],
+   "ukuran": [
+    0.06,
+    0.03,
+    0.06
+   ],
+   "warna": "#ffffff",
+   "cahaya": 1
+  },
+  {
+   "bentuk": "bola",
+   "di": "kepala",
+   "pos": [
+    0.37,
+    -0.65,
+    2.88
+   ],
+   "ukuran": [
+    0.06,
+    0.03,
+    0.06
+   ],
+   "warna": "#ffffff",
+   "cahaya": 1
+  },
+  {
+   "bentuk": "cincin",
+   "di": "kepala",
+   "pos": [
+    -0.34,
+    -0.66,
+    2.82
+   ],
+   "ukuran": [
+    0.26,
+    0.035
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "warna": "#ffd23f"
+  },
+  {
+   "bentuk": "cincin",
+   "di": "kepala",
+   "pos": [
+    0.34,
+    -0.66,
+    2.82
+   ],
+   "ukuran": [
+    0.26,
+    0.035
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "warna": "#ffd23f"
+  },
+  {
+   "bentuk": "kotak",
+   "di": "kepala",
+   "pos": [
+    0,
+    -0.66,
+    2.86
+   ],
+   "ukuran": [
+    0.14,
+    0.05,
+    0.05
+   ],
+   "warna": "#ffd23f",
+   "bulat": 0
+  },
+  {
+   "bentuk": "rantai",
+   "di": "kepala",
+   "titik": [
+    [
+     -0.24,
+     -0.62,
+     2.42
+    ],
+    [
+     0,
+     -0.64,
+     2.3
+    ],
+    [
+     0.24,
+     -0.62,
+     2.42
+    ]
+   ],
+   "tebal": [
+    0.04,
+    0.04
+   ],
+   "goyang": 0,
+   "warna": "#7a2e3a"
+  },
+  {
+   "nama": "hati",
+   "bentuk": "bola",
+   "pos": [
+    -0.2,
+    -0.38,
+    1.62
+   ],
+   "ukuran": [
+    0.46,
+    0.14,
+    0.46
+   ],
+   "warna": "#ff2f86"
+  },
+  {
+   "nama": "hati",
+   "bentuk": "bola",
+   "pos": [
+    0.2,
+    -0.38,
+    1.62
+   ],
+   "ukuran": [
+    0.46,
+    0.14,
+    0.46
+   ],
+   "warna": "#ff2f86"
+  },
+  {
+   "nama": "hati",
+   "bentuk": "bola",
+   "pos": [
+    -0.11,
+    -0.38,
+    1.42
+   ],
+   "ukuran": [
+    0.4,
+    0.14,
+    0.4
+   ],
+   "warna": "#ff2f86"
+  },
+  {
+   "nama": "hati",
+   "bentuk": "bola",
+   "pos": [
+    0.11,
+    -0.38,
+    1.42
+   ],
+   "ukuran": [
+    0.4,
+    0.14,
+    0.4
+   ],
+   "warna": "#ff2f86"
+  },
+  {
+   "nama": "hati",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    -0.38,
+    1.24
+   ],
+   "ukuran": [
+    0.3,
+    0.14,
+    0.3
+   ],
+   "warna": "#ff2f86"
+  }
+ ]
+}

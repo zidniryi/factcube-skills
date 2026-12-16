@@ -1,0 +1,8 @@
+#!/bin/sh
+# Pakai Python milik folder ini (.venv), kalau tidak ada pinjam dari Town Story Engine.
+DIR=$(cd "$(dirname "$0")" && pwd)
+for PY in "$DIR/.venv/bin/python" "$HOME/Downloads/town-story-engine-main/.venv/bin/python"; do
+  [ -x "$PY" ] && exec "$PY" "$DIR/kubus.py" "$@"
+done
+echo "Python belum siap. Jalankan: python3 pasang.py  (Python is not set up, run: python3 pasang.py)" >&2
+exit 1

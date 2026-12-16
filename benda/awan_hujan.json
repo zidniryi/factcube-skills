@@ -1,0 +1,210 @@
+{
+ "ket": "awan hujan",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -1.0,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.3,
+    1.04,
+    1.04
+   ],
+   "warna": "#9aa3b8"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "ukuran": [
+    1.8,
+    1.4400000000000002,
+    1.4400000000000002
+   ],
+   "warna": "#9aa3b8"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    1.05,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.4,
+    1.1199999999999999,
+    1.1199999999999999
+   ],
+   "warna": "#9aa3b8"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    -0.15
+   ],
+   "ukuran": [
+    1.5,
+    1.2000000000000002,
+    1.2000000000000002
+   ],
+   "warna": "#9aa3b8"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -1.3,
+    -0.2,
+    -1.1
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.97,
+    -0.2,
+    -1.55
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.64,
+    -0.2,
+    -2.0
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.31000000000000005,
+    -0.2,
+    -1.1
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.020000000000000018,
+    -0.2,
+    -1.55
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.3500000000000001,
+    -0.2,
+    -2.0
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.6799999999999999,
+    -0.2,
+    -1.1
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    1.01,
+    -0.2,
+    -1.55
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    1.34,
+    -0.2,
+    -2.0
+   ],
+   "ukuran": [
+    0.13,
+    0.13,
+    0.34
+   ],
+   "warna": "#6fc3ff",
+   "cahaya": 0.6
+  }
+ ]
+}

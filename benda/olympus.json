@@ -1,0 +1,48 @@
+{
+ "ket": "gunung Olympus Mons",
+ "tinggi": 2.6,
+ "bagian": [
+  {
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    1.3
+   ],
+   "ukuran": [
+    4.6,
+    4.6,
+    2.6
+   ],
+   "atas": 0.22,
+   "warna": "#c4532f"
+  },
+  {
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    2.6
+   ],
+   "ukuran": [
+    0.5,
+    0.1
+   ],
+   "warna": "#e0734a"
+  },
+  {
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    2.58
+   ],
+   "ukuran": [
+    0.9,
+    0.9,
+    0.08
+   ],
+   "warna": "#7a2c1c"
+  }
+ ]
+}

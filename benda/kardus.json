@@ -1,0 +1,51 @@
+{
+ "ket": "kotak barang",
+ "tinggi": 1.2,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.55
+   ],
+   "ukuran": [
+    1.3,
+    1.0,
+    1.1
+   ],
+   "warna": "#d9a066",
+   "bulat": 0.08
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.12
+   ],
+   "ukuran": [
+    1.36,
+    0.24,
+    0.06
+   ],
+   "warna": "#f2d9a6",
+   "bulat": 0
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    -0.51,
+    0.55
+   ],
+   "ukuran": [
+    0.24,
+    0.05,
+    1.12
+   ],
+   "warna": "#f2d9a6",
+   "bulat": 0
+  }
+ ]
+}

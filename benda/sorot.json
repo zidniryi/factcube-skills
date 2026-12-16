@@ -1,0 +1,23 @@
+{
+ "ket": "cahaya lampu sorot",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "sinar",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    3.6
+   ],
+   "ukuran": [
+    3.4,
+    3.4,
+    7.2
+   ],
+   "atas": 0.12,
+   "warna": "#fff3a8",
+   "cahaya": 0.9
+  }
+ ]
+}

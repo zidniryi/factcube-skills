@@ -1,0 +1,175 @@
+{
+ "ket": "Kubi tidur di kasur",
+ "tinggi": 2.4,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.35
+   ],
+   "ukuran": [
+    4.6,
+    2.5,
+    0.7
+   ],
+   "warna": "#7b5a9e",
+   "bulat": 0.1
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.82
+   ],
+   "ukuran": [
+    4.3,
+    2.3,
+    0.5
+   ],
+   "warna": "#e9e6ff",
+   "bulat": 0.18
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.95,
+    0.1,
+    1.5
+   ],
+   "ukuran": [
+    0.5,
+    2.5,
+    1.6
+   ],
+   "warna": "#5a3f7c",
+   "bulat": 0.08
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.25,
+    -0.1,
+    1.25
+   ],
+   "ukuran": [
+    1.25,
+    0.95,
+    0.38
+   ],
+   "warna": "#ffffff",
+   "bulat": 0.17
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.2,
+    -0.15,
+    1.78
+   ],
+   "ukuran": [
+    0.95,
+    0.9,
+    0.9
+   ],
+   "warna": "#e8b98a",
+   "bulat": 0.12,
+   "nama": "kepala"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.2,
+    -0.12,
+    2.18
+   ],
+   "ukuran": [
+    1.0,
+    0.95,
+    0.38
+   ],
+   "warna": "#4a3a34",
+   "bulat": 0.1,
+   "nama": "kepala"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.45,
+    -0.1,
+    1.28
+   ],
+   "ukuran": [
+    3.0,
+    2.0,
+    0.62
+   ],
+   "warna": "#5f8be8",
+   "bulat": 0.2,
+   "nama": "selimut"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.45,
+    -0.1,
+    1.62
+   ],
+   "ukuran": [
+    3.05,
+    2.05,
+    0.12
+   ],
+   "warna": "#7fa5ff",
+   "bulat": 0.05,
+   "nama": "selimut"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.4,
+    -0.64,
+    1.82
+   ],
+   "ukuran": [
+    0.2,
+    0.05,
+    0.05
+   ],
+   "warna": "#17121f",
+   "nama": "mata"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.0,
+    -0.64,
+    1.82
+   ],
+   "ukuran": [
+    0.2,
+    0.05,
+    0.05
+   ],
+   "warna": "#17121f",
+   "nama": "mata"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.2,
+    -0.64,
+    1.62
+   ],
+   "ukuran": [
+    0.16,
+    0.05,
+    0.05
+   ],
+   "warna": "#d98d7a",
+   "nama": "mulut"
+  }
+ ]
+}

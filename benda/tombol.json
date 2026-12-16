@@ -1,0 +1,53 @@
+{
+ "ket": "tombol merah besar",
+ "tinggi": 1.4,
+ "bagian": [
+  {
+   "nama": "dasar",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    0.3
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    0.6
+   ],
+   "warna": "#d9dbe8"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    0.66
+   ],
+   "ukuran": [
+    1.6,
+    1.6,
+    0.14
+   ],
+   "warna": "#8d90a8"
+  },
+  {
+   "nama": "tekan",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    1.0
+   ],
+   "ukuran": [
+    1.3,
+    1.3,
+    0.55
+   ],
+   "warna": "#ff2d4f",
+   "cahaya": 0.35,
+   "bulat": 0.2
+  }
+ ]
+}

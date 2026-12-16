@@ -1,0 +1,81 @@
+{
+ "ket": "rambu dilarang",
+ "tinggi": 3.4,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0.1,
+    1.2
+   ],
+   "ukuran": [
+    0.28,
+    0.28,
+    2.4
+   ],
+   "warna": "#8c8fa6",
+   "bulat": 0.05
+  },
+  {
+   "nama": "papan",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    -0.1,
+    2.9
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.1,
+    2.1,
+    0.18
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    -0.22,
+    2.9
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    0.95,
+    0.13,
+    0.13
+   ],
+   "warna": "#e11d48"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    -0.24,
+    2.9
+   ],
+   "ukuran": [
+    1.75,
+    0.1,
+    0.2
+   ],
+   "warna": "#e11d48",
+   "rot": [
+    0,
+    -45,
+    0
+   ],
+   "bulat": 0.04
+  }
+ ]
+}

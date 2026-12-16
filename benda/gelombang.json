@@ -1,0 +1,66 @@
+{
+ "ket": "gelombang sinyal",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "gel0",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    0.45,
+    0.07
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  },
+  {
+   "nama": "gel1",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    0.85,
+    0.07
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  },
+  {
+   "nama": "gel2",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    90,
+    0,
+    0
+   ],
+   "ukuran": [
+    1.25,
+    0.07
+   ],
+   "warna": "#7ef9ff",
+   "cahaya": 0.9
+  }
+ ]
+}

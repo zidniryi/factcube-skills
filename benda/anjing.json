@@ -1,0 +1,189 @@
+{
+ "ket": "anjing malas",
+ "tinggi": 1.0,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.42
+   ],
+   "ukuran": [
+    2.1,
+    0.95,
+    0.75
+   ],
+   "warna": "#e0bd8a",
+   "bulat": 0.22,
+   "nama": "badan"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.35,
+    0,
+    0.4
+   ],
+   "ukuran": [
+    0.85,
+    0.8,
+    0.65
+   ],
+   "warna": "#e0bd8a",
+   "bulat": 0.2,
+   "nama": "kepala"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.82,
+    0,
+    0.3
+   ],
+   "ukuran": [
+    0.4,
+    0.45,
+    0.3
+   ],
+   "warna": "#fff3e0",
+   "bulat": 0.1,
+   "nama": "moncong"
+  },
+  {
+   "nama": "hidung",
+   "bentuk": "bola",
+   "pos": [
+    2.03,
+    0,
+    0.36
+   ],
+   "ukuran": [
+    0.16,
+    0.14,
+    0.12
+   ],
+   "warna": "#17121f"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.2,
+    -0.45,
+    0.5
+   ],
+   "ukuran": [
+    0.4,
+    0.14,
+    0.55
+   ],
+   "warna": "#7a5230",
+   "bulat": 0.06,
+   "rot": [
+    0,
+    0,
+    0
+   ],
+   "nama": "telinga"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.2,
+    0.45,
+    0.5
+   ],
+   "ukuran": [
+    0.4,
+    0.14,
+    0.55
+   ],
+   "warna": "#7a5230",
+   "bulat": 0.06,
+   "nama": "telinga"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.52,
+    -0.41,
+    0.52
+   ],
+   "ukuran": [
+    0.24,
+    0.04,
+    0.04
+   ],
+   "warna": "#17121f",
+   "nama": "mata_tutup"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.52,
+    0.41,
+    0.52
+   ],
+   "ukuran": [
+    0.24,
+    0.04,
+    0.04
+   ],
+   "warna": "#17121f",
+   "nama": "mata_tutup"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.2,
+    0,
+    0.45
+   ],
+   "ukuran": [
+    0.7,
+    0.25,
+    0.25
+   ],
+   "warna": "#e0bd8a",
+   "bulat": 0.1,
+   "rot": [
+    0,
+    20,
+    0
+   ],
+   "nama": "ekor"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.9,
+    -0.3,
+    0.12
+   ],
+   "ukuran": [
+    0.5,
+    0.2,
+    0.22
+   ],
+   "warna": "#e0bd8a",
+   "bulat": 0.05,
+   "nama": "kaki"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.8,
+    -0.3,
+    0.12
+   ],
+   "ukuran": [
+    0.5,
+    0.2,
+    0.22
+   ],
+   "warna": "#e0bd8a",
+   "bulat": 0.05,
+   "nama": "kaki"
+  }
+ ]
+}

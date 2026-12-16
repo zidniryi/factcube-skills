@@ -1,0 +1,8 @@
+{
+  "ket": "tetes cairan (darah, air, minyak)",
+  "bagian": [
+    {"bentuk": "bola", "pos": [0, 0, 0.6], "ukuran": [1.2, 1.2, 1.2], "warna": "#2f7bff", "cahaya": 0.4, "ikut_warna": true},
+    {"bentuk": "kerucut", "pos": [0, 0, 1.38], "ukuran": [1.04, 1.04, 1.0], "warna": "#2f7bff", "cahaya": 0.4, "ikut_warna": true},
+    {"bentuk": "bola", "pos": [-0.25, -0.52, 0.8], "ukuran": [0.22, 0.1, 0.32], "warna": "#ffffff", "cahaya": 1}
+  ]
+}

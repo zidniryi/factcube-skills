@@ -1,0 +1,566 @@
+{
+ "ket": "keyboard",
+ "tinggi": 0.35,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.12
+   ],
+   "ukuran": [
+    3.4,
+    1.3,
+    0.24
+   ],
+   "warna": "#334155",
+   "bulat": 0.1,
+   "nama": "dasar"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.45,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.16,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.8699999999999999,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.58,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.29,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.0,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.29,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.58,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.8699999999999999,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.16,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.45,
+    -0.4,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.45,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.16,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.8699999999999999,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.58,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.29,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.0,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.29,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.58,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.8699999999999999,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.16,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.45,
+    -0.07,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.45,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -1.16,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.8699999999999999,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.58,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    -0.29,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.0,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.29,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.58,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.8699999999999999,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.16,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    1.45,
+    0.26,
+    0.28
+   ],
+   "ukuran": [
+    0.24,
+    0.26,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "tuts"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0.42,
+    0.28
+   ],
+   "ukuran": [
+    1.9,
+    0.24,
+    0.1
+   ],
+   "warna": "#e2e8f0",
+   "bulat": 0.04,
+   "nama": "spasi"
+  }
+ ]
+}

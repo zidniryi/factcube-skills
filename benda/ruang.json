@@ -1,0 +1,36 @@
+{
+ "ket": "ruang sarang",
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.75
+   ],
+   "ukuran": [
+    2.6,
+    0.3,
+    1.5
+   ],
+   "warna": "#24160d",
+   "bulat": 0.45
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0.01,
+    0.05
+   ],
+   "ukuran": [
+    2.5,
+    0.32,
+    0.1
+   ],
+   "warna": "#3b2416",
+   "bulat": 0.03
+  }
+ ],
+ "tinggi": 1.5
+}

@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.DS_Store
+*.zip
+
+# video buatan sendiri tidak ikut, kecuali dua contoh / your own videos stay local, except two examples
+video/*
+!video/gurita/
+!video/octopus/
+video/gurita/*
+video/octopus/*
+!video/gurita/fakta.json
+!video/gurita/sumber.md
+!video/octopus/fakta.json
+!video/octopus/sumber.md

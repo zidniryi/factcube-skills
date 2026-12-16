@@ -1,0 +1,7 @@
+{
+  "ket": "rumput laut bergoyang",
+  "bagian": [
+    {"bentuk": "rantai", "titik": [[0, 0, 0], [0.25, 0, 0.9], [-0.2, 0, 1.8], [0.15, 0, 2.7]], "tebal": [0.2, 0.05], "goyang": 0.35, "warna": "#2fbf71", "ikut_warna": true},
+    {"bentuk": "rantai", "titik": [[0.4, 0.2, 0], [0.2, 0.2, 0.7], [0.6, 0.2, 1.3], [0.45, 0.2, 1.9]], "tebal": [0.16, 0.04], "goyang": 0.35, "warna": "#1e9e63"}
+  ]
+}

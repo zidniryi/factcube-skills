@@ -1,0 +1,216 @@
+{
+ "ket": "Bumi",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#2577e3"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.374,
+    -0.535,
+    0.304
+   ],
+   "ukuran": [
+    0.82,
+    0.82,
+    0.82
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.245,
+    -0.674,
+    -0.063
+   ],
+   "ukuran": [
+    0.68,
+    0.68,
+    0.68
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.259,
+    -0.487,
+    -0.463
+   ],
+   "ukuran": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.447,
+    -0.533,
+    0.186
+   ],
+   "ukuran": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.551,
+    -0.293,
+    -0.36
+   ],
+   "ukuran": [
+    0.55,
+    0.55,
+    0.55
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.312,
+    0.54,
+    0.36
+   ],
+   "ukuran": [
+    0.9,
+    0.9,
+    0.9
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.456,
+    0.543,
+    -0.125
+   ],
+   "ukuran": [
+    0.8,
+    0.8,
+    0.8
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.141,
+    -0.388,
+    0.59
+   ],
+   "ukuran": [
+    0.6,
+    0.6,
+    0.6
+   ],
+   "warna": "#3fbf5a"
+  },
+  {
+   "nama": "awan",
+   "bentuk": "bola",
+   "pos": [
+    0.09,
+    -0.637,
+    0.54
+   ],
+   "ukuran": [
+    0.34,
+    0.34,
+    0.34
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "awan",
+   "bentuk": "bola",
+   "pos": [
+    -0.727,
+    -0.42,
+    0.0
+   ],
+   "ukuran": [
+    0.32,
+    0.32,
+    0.32
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "awan",
+   "bentuk": "bola",
+   "pos": [
+    0.322,
+    -0.69,
+    -0.355
+   ],
+   "ukuran": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "awan",
+   "bentuk": "bola",
+   "pos": [
+    0.786,
+    0.286,
+    0.073
+   ],
+   "ukuran": [
+    0.36,
+    0.36,
+    0.36
+   ],
+   "warna": "#ffffff"
+  },
+  {
+   "nama": "kutub",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0.86
+   ],
+   "ukuran": [
+    0.7,
+    0.7,
+    0.32
+   ],
+   "warna": "#ffffff"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "ket": "hati merah",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.27,
+    0,
+    0.3
+   ],
+   "ukuran": [
+    0.75,
+    0.45,
+    0.75
+   ],
+   "warna": "#ff3d6e"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.27,
+    0,
+    0.3
+   ],
+   "ukuran": [
+    0.75,
+    0.45,
+    0.75
+   ],
+   "warna": "#ff3d6e"
+  },
+  {
+   "nama": "bawah",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    -0.14
+   ],
+   "ukuran": [
+    1.24,
+    0.44,
+    0.76
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "atas": 0.06,
+   "warna": "#ff3d6e"
+  }
+ ]
+}

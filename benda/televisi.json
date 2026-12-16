@@ -1,0 +1,67 @@
+{
+ "ket": "televisi",
+ "tinggi": 2.6,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.1
+   ],
+   "ukuran": [
+    1.4,
+    0.9,
+    0.2
+   ],
+   "warna": "#3a3d55"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.45
+   ],
+   "ukuran": [
+    3.0,
+    0.7,
+    2.2
+   ],
+   "warna": "#2c2f45",
+   "bulat": 0.15
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    -0.37,
+    1.45
+   ],
+   "ukuran": [
+    2.6,
+    0.06,
+    1.8
+   ],
+   "warna": "#9fe8ff",
+   "cahaya": 0.8,
+   "nama": "layar"
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0.6,
+    -0.42,
+    0.9
+   ],
+   "ukuran": [
+    0.5,
+    0.05,
+    0.2
+   ],
+   "warna": "#ffe14d",
+   "cahaya": 0.6,
+   "nama": "layar"
+  }
+ ]
+}

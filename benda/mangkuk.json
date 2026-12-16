@@ -1,0 +1,87 @@
+{
+ "ket": "semangkuk bakso",
+ "tinggi": 1.2,
+ "bagian": [
+  {
+   "nama": "mangkuk",
+   "bentuk": "kerucut",
+   "pos": [
+    0,
+    0,
+    0.42
+   ],
+   "ukuran": [
+    1.5,
+    1.5,
+    0.8
+   ],
+   "rot": [
+    180,
+    0,
+    0
+   ],
+   "atas": 0.5,
+   "warna": "#f4f4f8"
+  },
+  {
+   "nama": "kuah",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    0.84
+   ],
+   "ukuran": [
+    1.38,
+    1.38,
+    0.06
+   ],
+   "warna": "#c98a3a"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    -0.3,
+    -0.1,
+    0.95
+   ],
+   "ukuran": [
+    0.46,
+    0.46,
+    0.46
+   ],
+   "warna": "#a9745a"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.28,
+    -0.2,
+    0.95
+   ],
+   "ukuran": [
+    0.46,
+    0.46,
+    0.46
+   ],
+   "warna": "#a9745a"
+  },
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0.05,
+    0.28,
+    0.95
+   ],
+   "ukuran": [
+    0.46,
+    0.46,
+    0.46
+   ],
+   "warna": "#a9745a"
+  }
+ ]
+}

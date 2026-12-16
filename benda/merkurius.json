@@ -1,0 +1,96 @@
+{
+ "ket": "Merkurius abu-abu",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#a8a29e"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.423,
+    -0.732,
+    0.308
+   ],
+   "ukuran": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "warna": "#7d7672"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.367,
+    -0.788,
+    -0.233
+   ],
+   "ukuran": [
+    0.36,
+    0.36,
+    0.36
+   ],
+   "warna": "#7d7672"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.111,
+    -0.627,
+    0.636
+   ],
+   "ukuran": [
+    0.28,
+    0.28,
+    0.28
+   ],
+   "warna": "#7d7672"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    0.625,
+    -0.524,
+    0.38
+   ],
+   "ukuran": [
+    0.3,
+    0.3,
+    0.3
+   ],
+   "warna": "#7d7672"
+  },
+  {
+   "nama": "bintik",
+   "bentuk": "bola",
+   "pos": [
+    -0.178,
+    -0.666,
+    -0.579
+   ],
+   "ukuran": [
+    0.4,
+    0.4,
+    0.4
+   ],
+   "warna": "#7d7672"
+  }
+ ]
+}

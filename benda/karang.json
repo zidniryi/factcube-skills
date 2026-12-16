@@ -1,0 +1,7 @@
+{
+  "ket": "karang",
+  "bagian": [
+    {"bentuk": "rantai", "ulang": 5, "titik": [[0, 0, 0], [0.35, 0, 0.6], [0.7, 0, 0.8], [0.75, 0, 1.45]], "tebal": [0.24, 0.14], "goyang": 0, "warna": "#ff9f43", "ikut_warna": true},
+    {"bentuk": "rantai", "titik": [[0, 0, 0], [0, 0.1, 1.0], [0.1, 0, 1.9]], "tebal": [0.3, 0.16], "goyang": 0, "warna": "#ff9f43", "ikut_warna": true}
+  ]
+}

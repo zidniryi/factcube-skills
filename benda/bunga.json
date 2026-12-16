@@ -1,0 +1,8 @@
+{
+  "ket": "bunga (warna kelopak bisa diganti)",
+  "bagian": [
+    {"bentuk": "rantai", "titik": [[0, 0, 0], [0.12, 0, 0.8], [0, 0, 1.6]], "tebal": [0.1, 0.08], "goyang": 0.05, "warna": "#2f9e44"},
+    {"nama": "kelopak", "bentuk": "bola", "ulang": 6, "pos": [0.42, 0, 1.65], "ukuran": [0.7, 0.42, 0.18], "warna": "#ff5fa2", "ikut_warna": true},
+    {"bentuk": "bola", "pos": [0, 0, 1.72], "ukuran": [0.45, 0.45, 0.3], "warna": "#ffd23f"}
+  ]
+}

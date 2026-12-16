@@ -1,0 +1,36 @@
+{
+ "ket": "balok logam timbal",
+ "tinggi": 1.3,
+ "bagian": [
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    0.6
+   ],
+   "ukuran": [
+    1.5,
+    1.2,
+    1.2
+   ],
+   "warna": "#8d93a6",
+   "bulat": 0.14
+  },
+  {
+   "bentuk": "kotak",
+   "pos": [
+    0,
+    0,
+    1.24
+   ],
+   "ukuran": [
+    1.0,
+    0.8,
+    0.1
+   ],
+   "warna": "#b4bacb",
+   "bulat": 0.04
+  }
+ ]
+}

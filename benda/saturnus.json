@@ -1,0 +1,158 @@
+{
+ "ket": "Saturnus bercincin",
+ "tinggi": 0,
+ "bagian": [
+  {
+   "nama": "badan",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "ukuran": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "warna": "#e6c57e"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0.5
+   ],
+   "ukuran": [
+    0.8345254037844386,
+    0.07
+   ],
+   "warna": "#c99c55"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.05
+   ],
+   "ukuran": [
+    0.9627492177719089,
+    0.08
+   ],
+   "warna": "#f7e2b0"
+  },
+  {
+   "nama": "sabuk",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    -0.55
+   ],
+   "ukuran": [
+    0.8036646544245033,
+    0.07
+   ],
+   "warna": "#c99c55"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    16,
+    -12,
+    0
+   ],
+   "ukuran": [
+    1.45,
+    0.07
+   ],
+   "warna": "#c9a86a"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    16,
+    -12,
+    0
+   ],
+   "ukuran": [
+    1.66,
+    0.11
+   ],
+   "warna": "#f1ddab"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    16,
+    -12,
+    0
+   ],
+   "ukuran": [
+    1.9,
+    0.09
+   ],
+   "warna": "#d8b978"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    16,
+    -12,
+    0
+   ],
+   "ukuran": [
+    2.13,
+    0.06
+   ],
+   "warna": "#f1ddab"
+  },
+  {
+   "nama": "cincin",
+   "bentuk": "cincin",
+   "pos": [
+    0,
+    0,
+    0
+   ],
+   "rot": [
+    16,
+    -12,
+    0
+   ],
+   "ukuran": [
+    2.3,
+    0.04
+   ],
+   "warna": "#b7965c"
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "judul": "Octopuses have 3 hearts",
+ "alas": "laut",
+ "suara": "en-US-AndrewNeural",
+ "kecepatan": 1.08,
+ "benda": {
+  "gurita": {
+   "model": "gurita",
+   "pos": [
+    0,
+    0,
+    0
+   ]
+  },
+  "insang1": {
+   "model": "jantung",
+   "pos": [
+    -0.9,
+    -0.35,
+    2.75
+   ],
+   "skala": 0.62,
+   "awal": "sembunyi"
+  },
+  "insang2": {
+   "model": "jantung",
+   "pos": [
+    0.9,
+    -0.35,
+    2.75
+   ],
+   "skala": 0.62,
+   "awal": "sembunyi"
+  },
+  "utama": {
+   "model": "jantung",
+   "pos": [
+    0,
+    -0.5,
+    3.05
+   ],
+   "skala": 0.88,
+   "awal": "sembunyi"
+  },
+  "tetes": {
+   "model": "tetes",
+   "pos": [
+    2.7,
+    -3.0,
+    0.2
+   ],
+   "skala": 1.3,
+   "awal": "sembunyi"
+  },
+  "maskot": {
+   "model": "kubi",
+   "pos": [
+    -2.9,
+    -3.3,
+    0
+   ],
+   "skala": 0.85,
+   "hadap": 12,
+   "awal": "sembunyi"
+  },
+  "rl1": {
+   "model": "rumput_laut",
+   "pos": [
+    -4.2,
+    2.6,
+    0
+   ],
+   "skala": 1.4
+  },
+  "rl2": {
+   "model": "rumput_laut",
+   "pos": [
+    4.3,
+    3.4,
+    0
+   ],
+   "skala": 1.7
+  },
+  "rl3": {
+   "model": "rumput_laut",
+   "pos": [
+    2.6,
+    4.4,
+    0
+   ]
+  },
+  "karang": {
+   "model": "karang",
+   "pos": [
+    -4.0,
+    -1.2,
+    0
+   ],
+   "skala": 1.1
+  },
+  "karang2": {
+   "model": "karang",
+   "pos": [
+    4.2,
+    -0.4,
+    0
+   ],
+   "warna": "#c77dff"
+  },
+  "batu": {
+   "model": "batu",
+   "pos": [
+    -1.8,
+    4.0,
+    0
+   ],
+   "skala": 1.3
+  },
+  "ikan": {
+   "model": "ikan",
+   "pos": [
+    -9,
+    2.0,
+    5.4
+   ]
+  },
+  "ikan2": {
+   "model": "ikan",
+   "pos": [
+    -12,
+    3.5,
+    6.6
+   ],
+   "skala": 0.7,
+   "warna": "#5ec8ff"
+  },
+  "ikan3": {
+   "model": "ikan",
+   "pos": [
+    3.4,
+    -3.0,
+    0.5
+   ],
+   "skala": 1.1,
+   "hadap": 180,
+   "warna": "#ff8a3d",
+   "awal": "sembunyi"
+  }
+ },
+ "adegan": [
+  {
+   "teks": "Did you know? An octopus has *three hearts!*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.3
+    ],
+    "jarak": 27,
+    "azimuth": -8,
+    "elevasi": 14
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "ikan",
+     "ke": [
+      9,
+      2.0,
+      5.4
+     ],
+     "cepat": 7,
+     "miring": 0
+    },
+    {
+     "saat": "octopus",
+     "apa": "putar",
+     "benda": "gurita",
+     "cepat": 0.8
+    },
+    {
+     "saat": "three",
+     "apa": "angka",
+     "tulisan": "3",
+     "y": 0.22
+    },
+    {
+     "saat": "hearts",
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": "hearts",
+     "apa": "muncul",
+     "benda": "utama"
+    },
+    {
+     "saat": "hearts",
+     "tunda": 0.12,
+     "apa": "muncul",
+     "benda": "insang1"
+    },
+    {
+     "saat": "hearts",
+     "tunda": 0.24,
+     "apa": "muncul",
+     "benda": "insang2"
+    }
+   ]
+  },
+  {
+   "teks": "Two hearts pump blood to the *gills,*",
+   "fakta": 1,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     3.0
+    ],
+    "jarak": 17,
+    "azimuth": 6,
+    "elevasi": 8
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 0.7
+    },
+    {
+     "saat": "Two",
+     "apa": "detak",
+     "benda": "insang1"
+    },
+    {
+     "saat": "Two",
+     "apa": "detak",
+     "benda": "insang2"
+    },
+    {
+     "saat": "gills",
+     "apa": "label",
+     "benda": "insang1",
+     "tulisan": "gill heart",
+     "geser": [
+      -0.12,
+      -0.11
+     ]
+    },
+    {
+     "saat": "gills",
+     "tunda": 0.1,
+     "apa": "label",
+     "benda": "insang2",
+     "tulisan": "gill heart",
+     "geser": [
+      0.12,
+      -0.14
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "and one sends it through the *whole body.*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     2.2
+    ],
+    "jarak": 23,
+    "azimuth": -14,
+    "elevasi": 14
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.3
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama"
+    },
+    {
+     "saat": "one",
+     "apa": "label",
+     "benda": "utama",
+     "tulisan": "main heart",
+     "geser": [
+      0.02,
+      -0.13
+     ]
+    },
+    {
+     "saat": "whole",
+     "apa": "aliran",
+     "dari": "utama",
+     "ke": [
+      [
+       -3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       -1.4,
+       -3.0,
+       0.6
+      ],
+      [
+       1.4,
+       -3.0,
+       0.6
+      ]
+     ],
+     "warna": "#ff5a6e"
+    }
+   ]
+  },
+  {
+   "teks": "Even its blood isn't red, it's *blue!*",
+   "fakta": 2,
+   "kamera": {
+    "lihat": [
+     1.0,
+     -1.0,
+     1.9
+    ],
+    "jarak": 24,
+    "azimuth": 10,
+    "elevasi": 12
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.14
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama"
+    },
+    {
+     "saat": "red",
+     "apa": "jatuh",
+     "benda": "tetes"
+    },
+    {
+     "saat": "red",
+     "apa": "warna",
+     "benda": "tetes",
+     "jadi": "#e8243c",
+     "lama": 0.8
+    },
+    {
+     "saat": "blue",
+     "apa": "warna",
+     "benda": "utama",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "blue",
+     "apa": "warna",
+     "benda": "insang1",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "blue",
+     "apa": "warna",
+     "benda": "insang2",
+     "jadi": "#2f7bff"
+    },
+    {
+     "saat": "blue",
+     "apa": "angka",
+     "tulisan": "BLUE",
+     "warna": "#5cc8ff",
+     "y": 0.22
+    },
+    {
+     "saat": "blue",
+     "apa": "aliran",
+     "dari": "utama",
+     "ke": [
+      [
+       -3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       3.2,
+       -1.3,
+       0.8
+      ],
+      [
+       -1.4,
+       -3.0,
+       0.6
+      ],
+      [
+       1.4,
+       -3.0,
+       0.6
+      ]
+     ],
+     "warna": "#4da3ff"
+    }
+   ]
+  },
+  {
+   "teks": "While swimming, the main heart actually *stops* for a moment.",
+   "fakta": 3,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     4.2
+    ],
+    "jarak": 27,
+    "azimuth": 16,
+    "elevasi": 7
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "tetes",
+     "bunyi": null
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      2.6
+     ],
+     "cepat": 1.1
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "utama",
+     "ke": [
+      0,
+      -0.5,
+      5.65
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "insang1",
+     "ke": [
+      -0.8,
+      -0.35,
+      5.35
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "insang2",
+     "ke": [
+      0.8,
+      -0.35,
+      5.35
+     ],
+     "cepat": 1.1,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.5
+    },
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 0.16
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "insang1"
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "insang2"
+    },
+    {
+     "saat": 0,
+     "apa": "detak",
+     "benda": "utama",
+     "lama": 1.6
+    },
+    {
+     "saat": "stops",
+     "apa": "warna",
+     "benda": "utama",
+     "jadi": "#6b7280",
+     "bunyi": "henti"
+    },
+    {
+     "saat": "stops",
+     "apa": "label",
+     "benda": "utama",
+     "tulisan": "paused",
+     "geser": [
+      0.1,
+      -0.12
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "That's why octopuses would rather *crawl.*",
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.2
+    ],
+    "jarak": 26,
+    "azimuth": -28,
+    "elevasi": 17
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "tembus",
+     "benda": "gurita/kepala",
+     "alfa": 1,
+     "bunyi": null
+    },
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      0
+     ],
+     "cepat": 0.8
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "utama"
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "insang1"
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "insang2"
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.7
+    },
+    {
+     "saat": "crawl",
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      2.0,
+      -0.6,
+      0
+     ],
+     "cepat": 1.4,
+     "miring": 6
+    }
+   ]
+  },
+  {
+   "teks": "And about *two thirds* of its nerve cells are in its arms.",
+   "fakta": 4,
+   "kamera": {
+    "lihat": [
+     0.3,
+     -0.5,
+     1.0
+    ],
+    "jarak": 29,
+    "azimuth": 0,
+    "elevasi": 30
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "pindah",
+     "benda": "gurita",
+     "ke": [
+      0,
+      0,
+      0
+     ],
+     "cepat": 0.6,
+     "miring": 0
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 0.8
+    },
+    {
+     "saat": "two",
+     "apa": "angka",
+     "tulisan": "2/3",
+     "y": 0.2
+    },
+    {
+     "saat": "arms",
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#ffe14d"
+    },
+    {
+     "saat": "arms",
+     "apa": "aliran",
+     "dari": "gurita/kepala",
+     "ke": [
+      [
+       -3.3,
+       -1.4,
+       0.7
+      ],
+      [
+       3.3,
+       -1.4,
+       0.7
+      ],
+      [
+       -1.4,
+       -3.2,
+       0.6
+      ],
+      [
+       1.4,
+       -3.2,
+       0.6
+      ],
+      [
+       -3.2,
+       1.4,
+       0.7
+      ],
+      [
+       3.2,
+       1.4,
+       0.7
+      ]
+     ],
+     "warna": "#fff27a",
+     "bunyi": "kilau"
+    }
+   ]
+  },
+  {
+   "teks": "So each arm can act *half on its own.*",
+   "kamera": {
+    "lihat": [
+     0,
+     -1.4,
+     0.9
+    ],
+    "jarak": 25,
+    "azimuth": 18,
+    "elevasi": 24
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#ffb347"
+    },
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 2.2
+    },
+    {
+     "saat": "half",
+     "apa": "label",
+     "benda": "gurita/lengan",
+     "tulisan": "its own \"mind\"",
+     "geser": [
+      -0.05,
+      -0.2
+     ]
+    }
+   ]
+  },
+  {
+   "teks": "Every *sucker* can also taste whatever it touches.",
+   "fakta": 5,
+   "kamera": {
+    "lihat": [
+     1.6,
+     -2.0,
+     0.8
+    ],
+    "jarak": 22,
+    "azimuth": 26,
+    "elevasi": 30
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1.6
+    },
+    {
+     "saat": "sucker",
+     "apa": "muncul",
+     "benda": "ikan3"
+    },
+    {
+     "saat": "taste",
+     "apa": "label",
+     "benda": "ikan3",
+     "tulisan": "mmm... fish!",
+     "geser": [
+      0.02,
+      -0.12
+     ]
+    },
+    {
+     "saat": "taste",
+     "apa": "aliran",
+     "dari": "ikan3",
+     "ke": "gurita/kepala",
+     "warna": "#7dff9a"
+    }
+   ]
+  },
+  {
+   "teks": "And its skin can *change color* in a flash!",
+   "fakta": 6,
+   "kamera": {
+    "lihat": [
+     0,
+     0,
+     1.8
+    ],
+    "jarak": 23,
+    "azimuth": -12,
+    "elevasi": 15
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "hilang",
+     "benda": "ikan3"
+    },
+    {
+     "saat": "change",
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#35c9a5",
+     "bunyi": "kilau"
+    },
+    {
+     "saat": "change",
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#35c9a5"
+    },
+    {
+     "saat": "color",
+     "tunda": 0.35,
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#d9a441",
+     "bunyi": "pop"
+    },
+    {
+     "saat": "color",
+     "tunda": 0.35,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#d9a441"
+    },
+    {
+     "saat": "flash",
+     "tunda": 0.25,
+     "apa": "warna",
+     "benda": "gurita/kepala",
+     "jadi": "#8b5cf6",
+     "bunyi": "pop"
+    },
+    {
+     "saat": "flash",
+     "tunda": 0.25,
+     "apa": "warna",
+     "benda": "gurita/lengan",
+     "jadi": "#8b5cf6"
+    }
+   ]
+  },
+  {
+   "teks": "Follow for more *fun facts!*",
+   "kamera": {
+    "lihat": [
+     -1.2,
+     -1.8,
+     1.9
+    ],
+    "jarak": 23,
+    "azimuth": -4,
+    "elevasi": 11
+   },
+   "aksi": [
+    {
+     "saat": 0,
+     "apa": "goyang",
+     "benda": "gurita",
+     "kuat": 1
+    },
+    {
+     "saat": 0,
+     "apa": "maskot",
+     "benda": "maskot",
+     "gaya": "lambai"
+    }
+   ]
+  }
+ ],
+ "bahasa": "en"
+}

@@ -1,0 +1,141 @@
+{
+ "ket": "pohon kiwi",
+ "tinggi": 3.9,
+ "bagian": [
+  {
+   "nama": "batang",
+   "bentuk": "silinder",
+   "pos": [
+    0,
+    0,
+    1.0
+   ],
+   "ukuran": [
+    0.45,
+    0.45,
+    2.0
+   ],
+   "warna": "#7a5532"
+  },
+  {
+   "nama": "daun",
+   "bentuk": "bola",
+   "pos": [
+    0,
+    0,
+    2.6
+   ],
+   "ukuran": [
+    2.4,
+    2.16,
+    1.92
+   ],
+   "warna": "#3fa356"
+  },
+  {
+   "nama": "daun",
+   "bentuk": "bola",
+   "pos": [
+    -0.9,
+    0,
+    2.2
+   ],
+   "ukuran": [
+    1.6,
+    1.4400000000000002,
+    1.2800000000000002
+   ],
+   "warna": "#3fa356"
+  },
+  {
+   "nama": "daun",
+   "bentuk": "bola",
+   "pos": [
+    0.9,
+    0.1,
+    2.3
+   ],
+   "ukuran": [
+    1.7,
+    1.53,
+    1.36
+   ],
+   "warna": "#3fa356"
+  },
+  {
+   "nama": "daun",
+   "bentuk": "bola",
+   "pos": [
+    0.2,
+    0.3,
+    3.2
+   ],
+   "ukuran": [
+    1.4,
+    1.26,
+    1.1199999999999999
+   ],
+   "warna": "#3fa356"
+  },
+  {
+   "nama": "buah",
+   "bentuk": "bola",
+   "pos": [
+    -0.7,
+    -0.5,
+    1.7
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.34
+   ],
+   "warna": "#a97c50"
+  },
+  {
+   "nama": "buah",
+   "bentuk": "bola",
+   "pos": [
+    0.5,
+    -0.5,
+    1.6
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.34
+   ],
+   "warna": "#a97c50"
+  },
+  {
+   "nama": "buah",
+   "bentuk": "bola",
+   "pos": [
+    1.1,
+    -0.5,
+    1.9
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.34
+   ],
+   "warna": "#a97c50"
+  },
+  {
+   "nama": "buah",
+   "bentuk": "bola",
+   "pos": [
+    -1.2,
+    -0.5,
+    2.0
+   ],
+   "ukuran": [
+    0.4,
+    0.34,
+    0.34
+   ],
+   "warna": "#a97c50"
+  }
+ ]
+}
