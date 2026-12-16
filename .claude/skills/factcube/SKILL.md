@@ -1,14 +1,15 @@
 ---
-name: kubus-fakta
-description: Make vertical "fun fact" short videos (3D cube island, mascot Kubi, word-by-word captions, narrator) in Indonesian or English with the Kubus Fakta engine, from a topic, a script or a link to a finished MP4 and its cover. Use whenever the user says "kubus fakta", "fun fact video", "fact video about ...", "bikin video fakta unik", "video fakta tentang ...", pastes a viral claim or a Quora link to turn into a video, asks for fact video ideas, or asks to preview or render one.
+name: factcube
+description: Make vertical "fun fact" short videos (3D cube island, mascot Kubi, word-by-word captions, narrator) in English or Indonesian with the FactCube engine (Kubus Fakta), from a topic, a script or a link to a finished MP4 and its cover. Use whenever the user says "factcube", "kubus fakta", "fun fact video", "fact video about ...", "bikin video fakta unik", "video fakta tentang ...", pastes a viral claim or a Quora link to turn into a video, asks for fact video ideas, or asks to preview or render one.
 ---
 
-# Kubus Fakta
+# FactCube (Kubus Fakta)
 
-The engine is in `{{FOLDER}}`. Run every command from that folder (`./kubus`, or `kubus` on Windows), even when the
-session was opened somewhere else. If it says Python is not set up, run `python3 pasang.py` there.
+The engine folder is the repository that contains `kubus.py`. Run every command from that folder (`./kubus`, or
+`kubus` on Windows), even when the session was opened somewhere else. If it says Python is not set up, run
+`python3 pasang.py` there.
 
-Before writing `fakta.json`, read `README.en.md` (or `README.md`, Indonesian) in the engine folder: the format, the
+Before writing `fakta.json`, read `README.md` (or `README.id.md`, Indonesian) in the engine folder: the format, the
 action names and how to build new models are there.
 
 Talk to the user in their language, in plain words, and run the commands yourself.

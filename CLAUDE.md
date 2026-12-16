@@ -1,7 +1,7 @@
 # Kubus Fakta: baca dulu
 
-Mesin video vertikal "fakta unik" (Bahasa Indonesia atau Inggris). Format dan semua aksi ada di README.md
-(English: README.en.md).
+Mesin video vertikal "fakta unik" (Bahasa Indonesia atau Inggris). Format dan semua aksi ada di README.id.md
+(English: README.md).
 
 - Bicara ke pengguna dalam bahasa yang dia pakai, santai dan sederhana. Kerjakan sendiri semua perintah.
 - Bahasa video: `./kubus baru <nama> --bahasa id` atau `en`.

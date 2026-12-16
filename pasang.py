@@ -43,12 +43,13 @@ def main():
     except SystemExit:
         kurang.append("Blender  -  https://www.blender.org/download/ (atau isi / or set BLENDER=/path/to/blender)")
 
-    tujuan = os.path.join(os.path.expanduser("~"), ".claude", "skills", "kubus-fakta", "SKILL.md")
+    tujuan = os.path.join(os.path.expanduser("~"), ".claude", "skills", "factcube", "SKILL.md")
     if os.path.exists(tujuan) and not a.timpa_skill:
         print("Skill sudah ada, tidak diubah / skill already exists, left as is:", tujuan)
     else:
-        with open(os.path.join(ROOT, "skill", "SKILL.md"), encoding="utf-8") as f:
-            isi = f.read().replace("{{FOLDER}}", ROOT)
+        with open(os.path.join(ROOT, ".claude", "skills", "factcube", "SKILL.md"), encoding="utf-8") as f:
+            judul = "# FactCube (Kubus Fakta)\n"
+            isi = f.read().replace(judul, judul + "\nInstalled engine folder: `%s`\n" % ROOT)
         os.makedirs(os.path.dirname(tujuan), exist_ok=True)
         with open(tujuan, "w", encoding="utf-8") as f:
             f.write(isi)

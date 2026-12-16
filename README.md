@@ -1,167 +1,191 @@
-# Kubus Fakta
+# FactCube Skills
 
-[English](README.en.md) | **Bahasa Indonesia**
+**English** | [Bahasa Indonesia](README.id.md)
 
-Mesin video pendek vertikal "fakta unik", dalam Bahasa Indonesia atau Inggris. Setiap fakta diperagakan di atas
-**pulau kubus melayang** bergaya balok mainan, dipandu **Kubi**, karakter berkacamata bulat. Gambar oleh Blender,
-sisanya Python, semuanya jalan di komputer sendiri. Hanya suara narator yang memakai layanan gratis Microsoft
-(`edge-tts`): butuh internet, dan teks narasinya dikirim ke sana.
+**Make vertical "fun fact" videos just by chatting with AI.** An AI skill plus a free video maker, in English or
+Indonesian (the Indonesian name is *Kubus Fakta*, "fact cube").
 
-## Yang dibutuhkan
+<p align="center"><img src="docs/demo.gif" width="300" alt="An octopus on a floating cube island, with captions"></p>
 
-| program | untuk |
+Each fact is acted out on a **floating cube island** in a toy-block style, hosted by **Kubi**, a character with round glasses.
+Blender draws the pictures, Python does the rest, and it all runs on your own computer. Only the narrator voice uses
+Microsoft's free service (`edge-tts`): it needs internet, and the narration text is sent there.
+
+## Gallery
+
+Real frames from videos made with it:
+
+![Octopus hearts, the Sun's mass, a color test, a shaky bridge, an ant farm, a space signal, a kiwi, a forbidden button](docs/galeri.jpg)
+
+And in English:
+
+![English version: captions, FACT badge, labels and the mascot](docs/english.jpg)
+
+## The AI skill
+
+The skill is in [`.claude/skills/factcube/SKILL.md`](.claude/skills/factcube/SKILL.md). It teaches the AI the whole
+job: pick a topic, check the facts, write the script, make the voice, look at the preview, fix it and render.
+
+- **Claude Code:** open this folder and the skill is picked up by itself. `python3 pasang.py` also installs it for
+  every folder.
+- **Other AI coding agents:** point them to [`AGENTS.md`](AGENTS.md).
+
+| you type | you get |
 |---|---|
-| [Python](https://www.python.org/downloads/) 3.9 ke atas | menjalankan mesin |
-| [Blender](https://www.blender.org/download/) (diuji dengan 5.3) | menggambar |
-| [FFmpeg](https://ffmpeg.org/download.html) | menggabung gambar dan suara |
-| [Claude Code](https://claude.com/claude-code) (opsional) | membuat video cukup dengan ngobrol |
+| "make a fun fact video about bees" | a checked, narrated, rendered MP4 |
+| "why do cats purr? make it a 1-minute video" | the same, at the length you ask |
+| "bikin video fakta unik tentang gurita" | the Indonesian version |
+| "give me 3 fact video ideas" | three topics to pick from |
 
-## Pemasangan
+## What you need
 
-1. Ambil foldernya: `git clone https://github.com/zidniryi/kubus-fakta.git`, atau klik **Code > Download ZIP** di
-   halaman GitHub lalu ekstrak. Taruh di tempat yang tidak akan dipindah-pindah.
-2. Buka terminal di folder itu, lalu jalankan:
+| program | for |
+|---|---|
+| [Python](https://www.python.org/downloads/) 3.9 or newer | running the maker |
+| [Blender](https://www.blender.org/download/) (tested with 5.3) | drawing |
+| [FFmpeg](https://ffmpeg.org/download.html) | joining pictures and sound |
+| [Claude Code](https://claude.com/claude-code) (optional) | making videos just by chatting |
+
+## Install
+
+1. Get the folder: `git clone https://github.com/zidniryi/factcube-skills.git`, or click **Code > Download ZIP** on the
+   GitHub page and unzip it. Put it somewhere you won't move it from.
+2. Open a terminal in that folder and run:
 
 ```bash
 python3 pasang.py
 ```
 
-Di Windows: `python pasang.py`. Pemasang membuat `.venv`, memasang paket Python, mengecek Blender dan FFmpeg, dan
-memasang skill Claude Code `kubus-fakta`. Kalau folder dipindah, jalankan lagi dengan `--timpa-skill`.
+On Windows: `python pasang.py`. It creates `.venv`, installs the Python packages, checks Blender and FFmpeg, and
+installs the `factcube` Claude Code skill. If you move the folder, run it again with `--timpa-skill`.
 
-## Cara pakai
+## How to use it
 
-### Dengan Claude Code (paling gampang)
+### With Claude Code (easiest)
 
-Buka Claude Code (boleh dari folder mana saja), lalu ketik misalnya:
+Open Claude Code (from any folder) and type, for example:
 
-- "bikin video fakta unik tentang lebah"
-- "bikin kubus fakta bahasa inggris tentang planet Mars"
-- "kasih 3 ide video fakta unik"
+- "make a fun fact video about bees"
+- "make a kubus fakta video about Mars in Indonesian"
+- "give me 3 fact video ideas"
 
-Claude akan mengecek faktanya, menulis naskah, membuat suara, menampilkan preview, lalu merender. Tugasmu:
-dengarkan suaranya dan lihat hasilnya.
+Claude checks the facts, writes the script, makes the voice, shows a preview and renders. Your job: listen to the
+voice and watch the result.
 
-### Manual
+### By hand
 
 ```bash
-./kubus baru lebah --judul "Fakta lebah"
-./kubus baru bees --title "Bee facts" --lang en
-./kubus cek lebah
-./kubus suara lebah
-./kubus preview lebah
-./kubus final lebah
-./kubus benda
+./kubus new bees --title "Bee facts" --lang en
+./kubus check bees
+./kubus voice bees
+./kubus preview bees
+./kubus final bees
+./kubus objects
 ```
 
-Di Windows tulis `.\kubus` sebagai ganti `./kubus`. Sesudah `baru`, isi `video/<nama>/fakta.json` (format di bawah)
-sebelum lanjut. Hasil akhir: `video/<nama>/hasil.mp4` (1080x1920).
+On Windows type `.\kubus` instead of `./kubus`. After `new`, fill in `video/<name>/fakta.json` (format below) before
+going on. The finished video is `video/<name>/hasil.mp4` (1080x1920).
 
-Coba dulu contoh yang sudah ada: `./kubus preview gurita` (Indonesia) atau `./kubus preview octopus` (Inggris),
-lalu buka `preview.mp4` di folder videonya.
+Try a ready-made example first: `./kubus preview octopus` (English) or `./kubus preview gurita` (Indonesian), then
+open `preview.mp4` in that video's folder.
 
-## Ciri khas
+## `fakta.json`
 
-| jurus | yang terlihat |
-|---|---|
-| Pulau kubus | satu dunia kecil per topik: `rumput`, `laut`, `salju`, `pasir`, `batu` |
-| Belah kubus (`belah`) | separuh depan pulau bergeser, isi bawah tanah kelihatan |
-| Tembus pandang (`tembus`) | badan jadi bening, organ di dalam terlihat |
-| Lencana `FAKTA 2/6` | penonton tahu masih ada fakta berikutnya |
-| Aksi pas dengan kata | setiap gerakan dipicu oleh kata yang sedang diucapkan |
-| Caption per kata | 1-3 kata, kata penting disorot warna toska |
-
-## Format `fakta.json`
+The field and action names are Indonesian words; keep them exactly as written.
 
 ```json
 {
-  "bahasa": "id",
+  "bahasa": "en",
   "alas": "laut",
-  "suara": "id-ID-ArdiNeural",
-  "kecepatan": 1.14,
+  "suara": "en-US-AndrewNeural",
+  "kecepatan": 1.08,
   "benda": {
     "gurita": {"model": "gurita", "pos": [0, 0, 0]},
     "utama": {"model": "jantung", "pos": [0, -0.5, 3.05], "skala": 0.9, "awal": "sembunyi"}
   },
   "adegan": [
     {
-      "teks": "Gurita punya *tiga jantung!*",
+      "teks": "An octopus has *three hearts!*",
       "fakta": 1,
       "kamera": {"lihat": [0, 0, 1.3], "jarak": 27, "azimuth": -8, "elevasi": 14},
-      "aksi": [{"saat": "jantung", "apa": "muncul", "benda": "utama"}]
+      "aksi": [{"saat": "hearts", "apa": "muncul", "benda": "utama"}]
     }
   ]
 }
 ```
 
-- `bahasa`: `id` (bawaan) atau `en`. Menentukan suara narator dan lencana `FAKTA` / `FACT`.
-- `suara`: nama suara edge-tts, misalnya `id-ID-ArdiNeural`, `id-ID-GadisNeural`, `en-US-AndrewNeural`,
-  `en-US-AvaNeural`. `kecepatan` 1 = normal.
-- `teks`: satu kalimat narasi. Kata di antara `*bintang*` disorot.
-- `fakta`: nomor untuk lencana (opsional).
-- `kamera`: `lihat` = nama benda atau `[x,y,z]`; `jarak` 15 (dekat) sampai 40 (seluruh pulau); `azimuth` memutar
-  keliling; `elevasi` tinggi pandang. Yang tidak ditulis ikut adegan sebelumnya.
-- Pulau berukuran 11 x 11, permukaannya di `z = 0`, sisi depan ke arah `y` negatif.
-- `saat`: kata di kalimat itu, atau angka 0-1 (posisi dalam kalimat). `tunda` menambah detik, `lama` membatasi durasi.
+| field | meaning |
+|---|---|
+| `bahasa` | `id` (default) or `en`: narrator voice and the `FAKTA` / `FACT` badge |
+| `alas` | the island: `rumput` grass, `laut` sea, `salju` snow, `pasir` sand, `batu` rock |
+| `suara`, `kecepatan` | edge-tts voice (`en-US-AndrewNeural`, `en-US-AvaNeural`, ...) and speed, 1 = normal |
+| `benda` | the objects: `model`, `pos` [x, y, z], `skala` size, `awal: "sembunyi"` to start hidden |
+| `adegan` | the scenes, one sentence each |
+| `teks` | the narration; words between `*stars*` are highlighted |
+| `fakta` | number shown on the badge (optional) |
+| `kamera` | `lihat` look at (object or [x,y,z]), `jarak` distance 15-40, `azimuth` turn, `elevasi` height |
+| `aksi` | actions; `saat` is a word of that sentence or 0-1, `tunda` adds seconds, `lama` limits how long |
 
-### Aksi (`apa`)
+The island is 11 x 11, its top is at `z = 0`, and its front faces negative `y`.
 
-| aksi | isian | arti |
+### Actions (`apa`)
+
+| action | settings | what happens |
 |---|---|---|
-| `muncul` / `hilang` | `benda` | pop masuk / keluar |
-| `jatuh` | `benda`, `dari` | jatuh dari atas lalu memantul |
-| `tumbuh` | `benda`, `cepat` | tumbuh dari tanah |
-| `pindah` | `benda`, `ke`, `cepat`, `miring` | bergerak ke titik baru |
-| `putar` / `getar` / `goyang` | `benda`, `kuat` | berputar, gemetar, bergoyang (lengan, sulur) |
-| `detak` | `benda`, `tempo` | berdenyut |
-| `warna` | `benda` atau `benda/bagian`, `jadi` | ganti warna |
-| `tembus` | `benda/bagian`, `alfa` | tembus pandang (`alfa` 1 = padat lagi) |
-| `label` | `benda`, `tulisan`, `geser` | papan nama dengan garis penunjuk |
-| `angka` | `tulisan`, `warna`, `y` | angka atau kata besar |
-| `aliran` | `dari`, `ke` (boleh daftar), `warna` | butiran mengalir |
-| `belah` | | pulau terbelah, perlihatkan bagian dalam (benda di `y` sekitar -0.6, `z` negatif) |
-| `melayang` | `benda`, `kuat` | naik turun pelan |
-| `rebah` | `benda`, `derajat`, `cepat` | miring ke samping |
-| `orbit` | `benda`, `pusat`, `periode` | mengitari sebuah titik |
-| `leleh` | `benda`, `cepat` | gepeng meleleh |
-| `kartu` | `kotak`, `isi` | papan 2D diam berisi tulisan/titik/balon chat (untuk tes dan cerita) |
-| `maskot` | `benda`, `gaya`: `lambai`, `tunjuk`, `kaget`, `lompat` | gerak Kubi |
+| `muncul` / `hilang` | `benda` | pops in / out |
+| `jatuh` | `benda`, `dari` | falls from above and bounces |
+| `tumbuh` | `benda`, `cepat` | grows out of the ground |
+| `pindah` | `benda`, `ke`, `cepat`, `miring` | moves to a new spot |
+| `putar` / `getar` / `goyang` | `benda`, `kuat` | spins, shakes, wiggles |
+| `detak` | `benda`, `tempo` | beats |
+| `warna` | `benda` or `benda/part`, `jadi` | changes color |
+| `tembus` | `benda/part`, `alfa` | see-through (`alfa` 1 = solid again) |
+| `label` | `benda`, `tulisan`, `geser` | name tag with a pointer line |
+| `angka` | `tulisan`, `warna`, `y` | big number or word |
+| `aliran` | `dari`, `ke` (list allowed), `warna` | flowing dots |
+| `belah` | | splits the island to show inside (objects near `y` -0.6, negative `z`) |
+| `melayang` | `benda`, `kuat` | floats up and down |
+| `rebah` | `benda`, `derajat`, `cepat` | tilts over |
+| `orbit` | `benda`, `pusat`, `periode` | circles a point |
+| `leleh` | `benda`, `cepat` | melts flat |
+| `kartu` | `kotak`, `isi` | still 2D board with text, dots or chat bubbles |
+| `maskot` | `benda`, `gaya`: `lambai`, `tunjuk`, `kaget`, `lompat` | Kubi waves, points, gasps, jumps |
 
-## Membuat benda baru
+## Making a new object
 
-Satu berkas JSON di `benda/` (atau `video/<nama>/benda/`), tanpa menulis program:
+One JSON file in `benda/` (or `video/<name>/benda/`), no programming:
 
 ```json
-{"ket": "apel", "bagian": [
+{"ket": "apple", "bagian": [
   {"bentuk": "bola", "pos": [0, 0, 0.6], "ukuran": [1.2, 1.2, 1.1], "warna": "#e8243c", "ikut_warna": true},
   {"bentuk": "rantai", "titik": [[0, 0, 1.1], [0.1, 0, 1.45]], "tebal": [0.07, 0.05], "warna": "#6b4226"}
 ]}
 ```
 
-Bentuk: `kotak`, `bola`, `silinder`, `kerucut`, `cincin`, `rantai` (tabung lentur: lengan, akar, ekor).
-`ulang: 8` menyalin bagian melingkar. `nama` mengelompokkan bagian supaya bisa diwarnai atau ditembuskan sendiri.
+Shapes: `kotak` box, `bola` ball, `silinder` cylinder, `kerucut` cone, `cincin` ring, `rantai` bendy tube.
+`ulang: 8` repeats a part in a circle. `nama` names a group so it can be colored or made see-through on its own.
 
-## Resep video (sekitar 25-45 detik)
+## A good recipe (25-60 seconds)
 
-1. **Hook** (2-3 detik): "Tahu nggak? ..." + angka atau benda besar bergerak di detik pertama.
-2. **4-6 fakta**, satu kalimat pendek per gambar. Tiap kalimat harus kelihatan di layar.
-3. **Kejutan** paling kuat di tengah, bukan di akhir saja.
-4. **Penutup**: Kubi melambai, "Follow buat fakta unik lainnya!"
+1. **Hook** (2-3 s): "Did you know? ..." with something big moving in the first second.
+2. **4-6 facts**, one short sentence per picture, each one visible on screen.
+3. Put the biggest surprise in the middle, not only at the end.
+4. **Ending:** Kubi waves, "Follow for more fun facts!"
 
-**Wajib:** cek setiap fakta ke sumber terpercaya sebelum dibuat, dan catat sumbernya di `sumber.md` folder video.
+Check every fact against a reliable source first and note it in the video folder's `sumber.md`.
 
-## Kalau ada masalah
+## If something goes wrong
 
-| pesan | yang dilakukan |
+| message | what to do |
 |---|---|
-| `Python belum siap` | jalankan `python3 pasang.py` |
-| `Blender belum terpasang` | pasang Blender, atau isi variabel `BLENDER` dengan lokasi programnya |
-| `ffmpeg` tidak ditemukan | pasang FFmpeg, lalu buka terminal baru |
-| `suara gagal` | cek internet; mesin sudah mengulang otomatis, coba jalankan lagi |
-| `render gagal` | lihat `video/<nama>/render.log` |
+| `Python belum siap` / Python is not set up | run `python3 pasang.py` |
+| `Blender belum terpasang` (Blender not installed) | install Blender, or set `BLENDER` to its location |
+| `ffmpeg` not found | install FFmpeg, then open a new terminal |
+| `suara gagal` (voice failed) | check your internet; it retries by itself, then try again |
+| `render gagal` (render failed) | read `video/<name>/render.log` |
 
-## Asal gaya dan lisensi
+## Style and licenses
 
-Formatnya (penjelasan 3D bergaya irisan, label, caption per kata, ajakan follow) dipelajari dari video penjelasan
-pendek di Instagram. Karakter, model, pulau, musik, dan efek suara dibuat sendiri dari nol. Font: Fredoka (lisensi
-SIL Open Font License 1.1).
+The format (cutaway-style 3D explainer, labels, word-by-word captions, follow call) was learned from short
+explainer videos on Instagram. The characters, models, islands, music and sound effects were made from scratch.
+Font: Fredoka (SIL Open Font License 1.1).
