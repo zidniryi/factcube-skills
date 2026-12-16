@@ -189,3 +189,8 @@ Bentuk: `kotak`, `bola`, `silinder`, `kerucut`, `cincin`, `rantai` (tabung lentu
 Formatnya (penjelasan 3D bergaya irisan, label, caption per kata, ajakan follow) dipelajari dari video penjelasan
 pendek di Instagram. Karakter, model, pulau, musik, dan efek suara dibuat sendiri dari nol. Font: Fredoka (lisensi
 SIL Open Font License 1.1).
+
+## Lisensi
+
+[MIT](LICENSE): bebas dipakai, diubah, dibagikan, dan dijual, asal catatan hak ciptanya tetap dicantumkan. Font
+Fredoka di `aset/` tetap memakai lisensinya sendiri (SIL Open Font License 1.1).

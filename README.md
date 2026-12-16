@@ -189,3 +189,8 @@ Check every fact against a reliable source first and note it in the video folder
 The format (cutaway-style 3D explainer, labels, word-by-word captions, follow call) was learned from short
 explainer videos on Instagram. The characters, models, islands, music and sound effects were made from scratch.
 Font: Fredoka (SIL Open Font License 1.1).
+
+## License
+
+[MIT](LICENSE): free to use, change, share and sell, as long as the copyright notice stays. The Fredoka font in
+`aset/` keeps its own license (SIL Open Font License 1.1).
